@@ -21,7 +21,7 @@ Veit sieht selbst, dass es widersprüchlich ist, eine bestimmte Auffassung darü
 
 Wie weit der Widerspruch reicht, zeigt sich, sobald die Interessen zweier Menschen miteinander kollidieren. Was für den Einzelnen von Wert ist, soll jeder selbst entscheiden. Nach welchem Maßstab der eine seine Interessen denen des anderen zu opfern hat, entscheidet allerdings Veit.
 
-## 1. Der moralische Nihilismus und die Irrtumstheorie {#nihilismus}
+## Der moralische Nihilismus und die Irrtumstheorie {#nihilismus}
 
 Veit vertritt den moralischen Nihilismus und im Speziellen die moralische Irrtumstheorie (*Moral Error Theory*). Der moralische Nihilismus leugnet die Existenz objektiver moralischer Werte. Die durch John Leslie Mackie bekannt gewordene Irrtumstheorie besagt darüber hinaus, dass moralische Aussagen zwar wahrheitsfähig, aber allesamt falsch seien.
 
@@ -99,7 +99,7 @@ Die Konsequenz ist ein ethischer Anarchismus. Selbst die Behauptung, jeder dürf
 
 Umso erstaunlicher ist es, mit welcher Selbstverständlichkeit Veit, wie wir im Folgenden sehen werden, den Utilitarismus zum allgemeingültigen Maßstab erhebt und mit absoluter Gewissheit ein moralisches Urteil nach dem anderen fällt, ohne dessen Geltungsanspruch zu begründen.
 
-## 2. Veits problematischer Wertbegriff {#wertbegriff}
+## Veits problematischer Wertbegriff {#wertbegriff}
 
 Veit wirft den Vertretern nichtutilitaristischer Ethiken vor, die tatsächlichen subjektiven Werte der Menschen auf dem Altar vermeintlich objektiver, in Wahrheit aber fiktiver Werte zu opfern. Er spricht sogar von einer Diktatur angeblich objektiver Werte (Veit 2026b, Abs. 8–9).
 
@@ -125,163 +125,8 @@ In meinem Aufsatz *Die Lösung des Sein-Sollen-Problems* lege ich dar, dass die 
 
 Damit ist auch Moores *Open-Question-Argument* beantwortet. Bei jedem instrumentellen Ziel lässt sich sinnvoll fragen, ob dessen Verfolgung selbst gut ist. Die Bewertung erfolgt anhand eines übergeordneten Ziels. Die Frage hingegen, ob die Linienfitness als oberstes Ziel selbst gut sei, ist sinnlos. Sie setzt einen weiteren übergeordneten Maßstab voraus, anhand dessen die Linienfitness bewertet werden könnte. Dann wäre sie aber kein Oberziel mehr.
 
-### Der Utilitarismus und der effektive Altruismus {#effektiver-altruismus}
 
-Veit beruft sich ausdrücklich auf Jeremy Bentham und John Stuart Mill. In *The End of Moral Philosophy* verweist er zudem auf seinen früheren Aufsatz *Why Effective Altruists (And Everyone Else) Should Become Nihilists*, in dem er erklärt, als bekennender Utilitarist den Zielen des effektiven Altruismus nahezustehen (Veit 2026a, Abs. 3, Veit 2026b, Abs. 10).
-
-Der effektive Altruismus verfolgt das Ziel, mithilfe wissenschaftlicher Erkenntnisse und rationaler Abwägungen mit den verfügbaren Ressourcen möglichst viel Gutes zu bewirken. Ein wesentlicher Bestandteil ist die Forderung, die Wirksamkeit verschiedener Hilfsmaßnahmen miteinander zu vergleichen und die verfügbaren Mittel dort einzusetzen, wo sie den größtmöglichen Nutzen erzielen.
-
-Der effektive Altruismus setzt zwar keine bestimmte ethische Theorie voraus, wird aber unter anderem von Peter Singer auf utilitaristischer Grundlage vertreten (Singer 2015).
-
-In einem weiteren Aufsatz vom 10. Oktober 2026 erklärt Veit, einer der wesentlichen Gründe, weshalb er zögere, sich selbst als effektiven Altruisten zu bezeichnen, sei ausgerechnet die Tatsache, dass er Utilitarist sei. Er wünsche sich, die Vertreter des effektiven Altruismus wären wesentlich utilitaristischer (Veit 2026d).
-
-Veits Einwand gegen den gegenwärtigen effektiven Altruismus besteht demnach darin, dass dessen Vertreter das utilitaristische Maximierungsprinzip seiner Auffassung nach nicht konsequent genug verfolgen. Er vertritt somit selbst eine utilitaristische Variante des effektiven Altruismus.
-
-#### Wie viel Altruismus darf es denn sein? {#grenzen-des-altruismus}
-
-Peter Singer fordert bereits 1972 in seinem Aufsatz *Famine, Affluence, and Morality*, wir sollten so lange spenden, bis wir durch eine weitere Spende uns selbst oder unseren Angehörigen ebenso viel Leid zufügten, wie wir durch diese Spende anderen ersparten. Singer stellt ausdrücklich fest, dass dies bedeuten würde, den eigenen materiellen Lebensstandard annähernd auf das Niveau eines damaligen bengalischen Flüchtlings zu reduzieren (Singer 1972, S. 241).
-
-Wer in Mitteleuropa ein durchschnittliches Einkommen erzielt, müsste unter diesen Voraussetzungen einen erheblichen Teil seines Einkommens spenden. Solange sich mit dem Geld, das ich für eine größere Wohnung, einen Urlaub oder ein gutes Abendessen ausgebe, anderswo mehr Leid verhindern lässt, als mir durch den Verzicht darauf entsteht, wäre ich zum Verzicht verpflichtet.
-
-Warum überhaupt eine eigene Wohnung? Weshalb keine kleine Gemeinschaftsunterkunft? Warum sich etwas anderes als Spaghetti und Dosenbohnen leisten, solange sich mit dem eingesparten Geld anderswo Hunger und Krankheiten bekämpfen lassen?
-
-Und weshalb überhaupt eigene Kinder bekommen? Mit dem Geld, das ich für die Erziehung und Ausbildung eines einzigen Kindes in Mitteleuropa aufwende, ließen sich unter Umständen zahlreiche Kinder in ärmeren Ländern vor dem Hungertod bewahren.
-
-Singer beschäftigt sich tatsächlich mit diesem Einwand. Unter anderem rechtfertigt er die Entscheidung effektiver Altruisten, eigene Kinder zu bekommen, mit der Aussicht, dass diese später ihrerseits überdurchschnittlich viel Gutes bewirken könnten (Singer 2015, Kap. 3).
-
-Die Entscheidung, eigene Kinder zu bekommen, bedarf demnach bereits einer Rechtfertigung anhand ihres voraussichtlichen Nutzens für andere.
-
-Damit wird das tatsächliche evolutionäre Oberziel eines jeden Lebewesens, die eigene Linienfitness, einem dogmatisch gesetzten gesellschaftlichen Gesamtziel untergeordnet.
-
-### Die Formen des Utilitarismus {#formen-utilitarismus}
-
-Die verschiedenen Formen des Utilitarismus unterscheiden sich zunächst darin, was maximiert werden soll. Eine weitere Unterscheidung betrifft die Frage, ob das Maximierungsprinzip auf einzelne Handlungen oder auf allgemeine Handlungsregeln angewandt wird.
-
-#### Der klassische oder hedonistische Utilitarismus {#hedonistischer-utilitarismus}
-
-Der klassische Utilitarismus erhebt das Glück zum obersten Wert und fordert die Maximierung des gesamten Glücks und die Minimierung des gesamten Leids aller Betroffenen. Während Bentham (1789) Lust und Schmerz quantitativ zu erfassen versucht, unterscheidet Mill (1861) zusätzlich zwischen qualitativ höher- und minderwertigen Freuden.
-
-Weder Bentham noch Mill gelingt es zu begründen, weshalb das Glück das oberste Ziel eines jeden Menschen sein sollte und weshalb darüber hinaus jeder Mensch das Glück aller anderen maximieren sollte.
-
-#### Der Präferenzutilitarismus {#praeferenzutilitarismus}
-
-Der Präferenzutilitarismus erhebt die Befriedigung der individuellen Präferenzen aller Betroffenen zum obersten Wert. Damit sollen unter anderem jene Fälle berücksichtigt werden, in denen Menschen etwas anstreben, obwohl ihnen dessen Verwirklichung mehr Leid als Freude bereitet.
-
-Die Präferenzen verschiedener Menschen widersprechen sich allerdings häufig.
-
-Ich hätte beispielsweise gerne jene wunderschöne Villa am Sonnenhang, vollkommen ruhig gelegen und dennoch nur fünf Autominuten vom Zentrum der nächsten Großstadt entfernt. Leider hätten zahlreiche andere Menschen ebenfalls gerne genau diese Villa.
-
-Wer soll sie bekommen und weshalb?
-
-Nehmen wir an, ein Mensch habe die Präferenz, sämtliche anderen Menschen zu beherrschen und sich auf deren Kosten zu bereichern. Die übrigen hätten die Präferenz, von ihm weder beherrscht noch ausgebeutet zu werden. Vielleicht hätten sogar alle Menschen die Präferenz, sämtliche anderen zu beherrschen.
-
-Selbst die vollständige Übereinstimmung aller Menschen hinsichtlich ihrer individuellen Präferenzen könnte demnach zu einem unauflösbaren Interessenkonflikt führen.
-
-Nach welchem Maßstab sollen die Präferenzen der Einzelnen gegeneinander gewichtet werden? Nach ihrer Intensität? Nach der Anzahl der Menschen, die eine bestimmte Präferenz besitzen? Nach den Folgen ihrer Befriedigung?
-
-Im letzten Fall benötigte man bereits einen von den Präferenzen unabhängigen Wertmaßstab, anhand dessen diese Folgen bewertet werden könnten.
-
-Aus den individuellen Präferenzen selbst folgt keinerlei Verpflichtung, die Präferenzen anderer Menschen bei der Verfolgung der eigenen zu berücksichtigen. Beließe man es bei den individuellen Präferenzen als jeweils oberstem Maßstab, gelangte man zu einem anarchistischen Egozentrismus. Die Forderung nach einer Maximierung der Präferenzbefriedigung aller ist eine zusätzliche, von außen an den Einzelnen gestellte Forderung.
-
-Hinzu kommt, dass wir uns sowohl hinsichtlich unserer Ziele als auch hinsichtlich der zu ihrer Verwirklichung geeigneten Mittel irren können. Die Befriedigung einer Präferenz kann daher den tatsächlichen Interessen des Betroffenen unmittelbar zuwiderlaufen (vgl. [Abschnitt 2](#wertbegriff)).
-
-#### Der Handlungsutilitarismus {#handlungsutilitarismus}
-
-Der Handlungsutilitarismus beurteilt jede einzelne Handlung anhand ihrer Konsequenzen. Moralisch richtig ist diejenige Handlung, die unter den verfügbaren Alternativen den größten Gesamtnutzen hervorbringt.
-
-Welche Konsequenzen sollen allerdings berücksichtigt werden? Und anhand welchen Maßstabs sollen sie bewertet werden?
-
-Eine Handlung kann das subjektive Wohlbefinden eines Menschen erhöhen, seine Gesundheit ruinieren, seine wirtschaftliche Situation verbessern und zugleich den Fortbestand seiner genealogischen Linie gefährden.
-
-Die bloße Feststellung dieser Konsequenzen erlaubt noch keinerlei Entscheidung darüber, welche Handlung vorzuziehen ist. Dazu benötigt man bereits einen Wertmaßstab, anhand dessen die verschiedenen Konsequenzen bewertet und gegeneinander gewichtet werden können.
-
-Wer behauptet, er orientiere sich lediglich an den praktischen Konsequenzen einer Handlung, verschweigt den Maßstab, anhand dessen er diese Konsequenzen beurteilt. Diesem Fehler begegnen wir bei Veits Berufung auf den Pragmatismus erneut (vgl. [Abschnitt 4](#pragmatismus)).
-
-#### Der Regelutilitarismus {#regelutilitarismus}
-
-Der Regelutilitarismus beurteilt Handlungen anhand allgemeiner Regeln, deren Befolgung den größtmöglichen Gesamtnutzen hervorbringt. So könnte die allgemeine Einhaltung von Versprechen aufgrund des dadurch ermöglichten gegenseitigen Vertrauens langfristig von größerem Nutzen sein.
-
-Was aber, wenn im Einzelfall der Bruch eines Versprechens selbst unter Berücksichtigung sämtlicher langfristiger Konsequenzen den Gesamtnutzen erhöht? Besteht man auf der Einhaltung der Regel, verzichtet man im Einzelfall auf die Nutzenmaximierung. Gestattet man hingegen immer dann eine Ausnahme, wenn dadurch der Gesamtnutzen erhöht wird, gelangt man wieder zum Handlungsutilitarismus.
-
-### Wessen Nutzen soll überhaupt maximiert werden? {#wessen-nutzen}
-
-Sämtliche Formen des Utilitarismus stehen vor einem weiteren Problem. Wessen Glück, Wohlbefinden oder Präferenzbefriedigung soll überhaupt in die Berechnung eingehen?
-
-Das meiner Familie, meines Dorfes, meiner Gesellschaft, sämtlicher Menschen oder sämtlicher empfindungsfähiger Lebewesen?
-
-Singer vertritt ausdrücklich die Auffassung, die räumliche Entfernung eines Menschen dürfe bei der Entscheidung, wem wir helfen sollten, für sich genommen keine Rolle spielen. Es sei moralisch unerheblich, ob es sich um das Kind meines Nachbarn oder um einen Menschen auf einem anderen Kontinent handle (Singer 1972, S. 231–232).
-
-Weshalb sollte für mich das Wohlergehen eines Angehörigen eines indigenen Volkes im brasilianischen Amazonasgebiet, mit dem ich niemals in Kontakt getreten bin und aller Wahrscheinlichkeit nach niemals in Kontakt treten werde, denselben Stellenwert besitzen wie das Wohlergehen der Menschen aus meinem Nachbardorf, mit denen ich täglich zusammenarbeite und auf deren Zusammenarbeit ich angewiesen bin?
-
-Schon die Reduktion dieser Unterschiede auf die räumliche Entfernung unterschlägt die tatsächlichen sozialen, wirtschaftlichen und biologischen Beziehungen zwischen Menschen.
-
-Dass beide Menschen gleichermaßen Interessen besitzen, begründet keine Verpflichtung meinerseits, ihre Interessen gleichermaßen zu berücksichtigen.
-
-#### Der Longtermismus {#longtermismus}
-
-Und weshalb sollte die Berechnung auf die gegenwärtig lebenden Menschen beschränkt bleiben?
-
-Die Vertreter des sogenannten Longtermismus beziehen ausdrücklich die Interessen zukünftiger Generationen in ihre Überlegungen ein. Vertreter des starken Longtermismus wie Hilary Greaves und William MacAskill argumentieren, dass bei besonders folgenreichen Entscheidungen deren Auswirkungen auf die ferne Zukunft von überragender Bedeutung seien (Greaves & MacAskill 2025).
-
-Verbindet man diese Auffassung mit dem utilitaristischen Maximierungsprinzip, ergibt sich ein weiteres Problem.
-
-Schon aufgrund der potenziell gewaltigen Anzahl zukünftiger Menschen könnte eine geringfügige Verbesserung ihres durchschnittlichen Wohlbefindens das gesamte Leid der gegenwärtig lebenden Menschheit rechnerisch überwiegen.
-
-Wie viele zukünftige Generationen sollen berücksichtigt werden? Mit welchen Wahrscheinlichkeiten gehen ihre Existenz und die Folgen unserer gegenwärtigen Entscheidungen in die Berechnung ein? Und wie sollen wir die Präferenzen von Menschen bestimmen, deren Existenz selbst von unseren heutigen Entscheidungen abhängt?
-
-Während wir nicht einmal die langfristigen Folgen zahlreicher gegenwärtiger politischer Entscheidungen zuverlässig abschätzen können, sollen wir nun das Wohlbefinden potenzieller Menschen in Hunderten, Tausenden oder gar Millionen von Jahren maximieren.
-
-### Das Problem der Messbarkeit und Vergleichbarkeit {#messbarkeit}
-
-Selbst wenn man sich auf einen gemeinsamen Wertmaßstab und die Gesamtheit der zu berücksichtigenden Lebewesen geeinigt hätte, müsste sich der zu maximierende Wert quantitativ bestimmen und zwischen verschiedenen Individuen vergleichen lassen.
-
-Wie viel Freude muss ich einem Menschen bereiten, um das Leid eines anderen aufzuwiegen? Wie viele befriedigte Präferenzen eines Menschen entsprechen einer unbefriedigten Präferenz eines anderen? Und in welchem Verhältnis steht das Leid eines Menschen zu dem eines Schweins, einer Maus oder einer Garnele?
-
-Veit ist dieses Problem durchaus bekannt. Gemeinsam mit Heather Browning veröffentlichte er bereits 2021 unter dem Titel *Does utilitarianism need a rethink?* eine Rezension des Buches *The Pursuit of Happiness* von Louis Narens und Brian Skyrms, die sich ausdrücklich mit der Messbarkeit und interindividuellen Vergleichbarkeit des Nutzens beschäftigt.
-
-Browning und Veit halten es aufgrund der anatomischen und evolutionären Gemeinsamkeiten verschiedener Individuen für möglich, eines Tages eine naturwissenschaftliche Grundlage für den quantitativen Vergleich ihrer Lust- und Leidempfindungen zu finden. Entsprechende Fortschritte erwarten sie insbesondere von den Neurowissenschaften (Browning & Veit 2021).
-
-Nehmen wir an, dies gelänge tatsächlich. Wir könnten die Intensität und Dauer jeder Lust- und Leidempfindung sämtlicher empfindungsfähiger Lebewesen exakt messen und miteinander vergleichen.
-
-Weshalb sollte ich dann das Leid eines beliebigen anderen Lebewesens genauso gewichten wie mein eigenes oder das meiner Kinder?
-
-Und weshalb sollte die Summe dieser Messwerte überhaupt das oberste Ziel meines Handelns darstellen?
-
-Ein Thermometer ermöglicht es mir, Temperaturen objektiv zu messen und miteinander zu vergleichen. Daraus folgt weder, dass ich die Temperatur maximieren sollte, noch, dass ich die Summe sämtlicher Temperaturen im Universum maximieren sollte.
-
-Auch die vollkommen exakte Messbarkeit subjektiven Wohlbefindens würde keines der beiden Grundprobleme des Utilitarismus lösen.
-
-#### Der Nutzen des eigenen Ablebens
-
-Nehmen wir an, ich erreiche das Pensionsalter, bin auf die Unterstützung anderer angewiesen und verursache der Gesellschaft durch meine Pension, medizinische Versorgung und Pflege erhebliche Kosten.
-
-Mein Tod würde diese Kosten erheblich reduzieren. Das dadurch eingesparte Geld könnte zur Verbesserung der Lebensbedingungen zahlreicher anderer Menschen verwendet werden.
-
-Selbstverständlich wäre der finanzielle Nutzen allein noch kein utilitaristisches Argument für meinen Tod. Nehmen wir jedoch an, die Rechnung ginge selbst unter Berücksichtigung meines eigenen Interesses am Weiterleben, der Interessen meiner Angehörigen und sämtlicher weiterer Konsequenzen zugunsten meines Todes aus.
-
-Weshalb sollte ich das Ergebnis dieser Rechnung als für mich verbindlich anerkennen?
-
-Wer mir antwortet, mein Interesse am eigenen Fortleben habe unter diesen Umständen Vorrang, hat das utilitaristische Maximierungsprinzip bereits einem anderen Wertmaßstab untergeordnet.
-
-### Welche Form des Utilitarismus vertritt Veit? {#veits-utilitarismus}
-
-Veit scheint eine Kombination aus hedonistischem Utilitarismus und Präferenzutilitarismus zu vertreten. So begründet er seine Vorliebe für den Utilitarismus unter anderem damit, dass dieser sich daran orientiere, was das Leben der Einzelnen aus ihrer eigenen Sicht verbessere. Als subjektive Werte bezeichnet er sowohl positive mentale Zustände als auch die Befriedigung individueller Präferenzen (Veit 2026b, Abs. 5–7).
-
-Beide Maßstäbe können einander widersprechen. Jemand kann beispielsweise ausdrücklich die Wahrheit erfahren wollen, obwohl er weiß, dass ihn diese dauerhaft unglücklicher machen wird. Erfährt er die Wahrheit, ist seine Präferenz befriedigt, sein Wohlbefinden hingegen vermindert. Welcher der beiden Maßstäbe hat nun Vorrang?
-
-Veit bezieht darüber hinaus ausdrücklich andere empfindungsfähige Tiere in seine utilitaristischen Überlegungen ein. Darin bestehen Parallelen zu Peter Singers Tierethik und zu Sam Harris’ Forderung nach einer Maximierung des Wohlbefindens bewusster Lebewesen (Singer 1975, 1993, Harris 2010).
-
-Soweit Veit fordert, konkrete Interessenkonflikte anhand ihrer jeweiligen Konsequenzen und mithilfe von Kosten-Nutzen-Analysen zu entscheiden, entspricht sein Vorgehen dem Handlungsutilitarismus. Ob er allgemeinen Regeln auch dann Vorrang einräumt, wenn ihre Befolgung im Einzelfall den Gesamtnutzen vermindert, erläutert er nicht.
-
-Am Ende seines Aufsatzes erklärt Veit schließlich, die normative Ethik könne vollständig durch die empirische Untersuchung der optimalen Lösung unserer Interessenkonflikte ersetzt werden. Die Moralphilosophen sollten künftig eine ähnliche Aufgabe gegenüber dieser neuen Moralwissenschaft übernehmen wie die Wissenschaftsphilosophen gegenüber den übrigen Wissenschaften (Veit 2026b, Abs. 35–37).
-
-Wer aber bestimmt, welche Interessen berücksichtigt werden, wie sie gegeneinander zu gewichten sind und was überhaupt als optimale Lösung gelten soll?
-
-Wer diese Entscheidungen trifft, bestimmt zugleich, welche Ziele die übrigen Menschen zu verfolgen und welche Opfer sie dafür zu erbringen haben.
-
-Genau diesen Anspruch wirft Veit den Vertretern anderer Ethiken vor.
-
-## 3. Der Utilitarismus org {#utilitarismus}
+## Der Utilitarismus {#utilitarismus}
 
 Wie bereits im [ersten Abschnitt](#nihilismus) gezeigt, ist die von Veit vertretene moralische Irrtumstheorie mit keiner einzigen moralischen Forderung vereinbar, die objektive Geltung beansprucht. Der Utilitarismus beruht auf zwei grundlegenden Prinzipien. Erstens wird ein oberster Wert festgelegt, beispielsweise das Glück, das Wohlbefinden oder die Befriedigung individueller Präferenzen. Zweitens wird gefordert, diesen Wert über alle Betroffenen hinweg zu maximieren bzw. einen negativen Wert wie Leid zu minimieren. Sowohl die Festlegung des obersten Wertes als auch das Maximierungsprinzip sind mit der moralischen Irrtumstheorie unvereinbar.
 
@@ -303,11 +148,11 @@ Der Präferenzutilitarismus erhebt die Befriedigung der individuellen Präferenz
 
 Allerdings können wir uns sowohl hinsichtlich unserer Ziele als auch hinsichtlich der zu ihrer Verwirklichung geeigneten Mittel irren. Die Befriedigung einer Präferenz kann daher den tatsächlichen Interessen des Betroffenen unmittelbar zuwiderlaufen (vgl. [Abschnitt 2](#wertbegriff)).
 
-#### Der Handlungsutilitarismus {#handlungsutilitarismus}
+#### Der Handlungsutilitarismus org {#handlungsutilitarismus}
 
-Der Handlungsutilitarismus beurteilt jede einzelne Handlung anhand ihrer Konsequenzen. Moralisch richtig ist diejenige Handlung, die unter den verfügbaren Alternativen den größten Gesamtnutzen hervorbringt.
+Der Handlungsutilitarismus beurteilt jede einzelne Handlung anhand ihrer Konsequenzen. Moralisch richtig ist danach diejenige Handlung, die unter den verfügbaren Alternativen den größten Gesamtnutzen hervorbringt.
 
-Damit wäre beispielsweise der Bruch eines Versprechens immer dann moralisch geboten, wenn sich dadurch unter Berücksichtigung sämtlicher Konsequenzen ein größerer Gesamtnutzen erzielen ließe als durch dessen Einhaltung.
+Insofern ist der Handlungsutilitarismus eine Form des Pragmatismus. Der Handlungsutilitarismus allein legt   nicht fest, welcher Wert maximiert werden soll. Ohne einen solchen Wertmaßstab lässt sich weder der Gesamtnutzen einer Handlung bestimmen noch entscheiden, welche Handlung vorzuziehen ist. Die Forderung nach Maximierung des Gesamtnutzens bleibt somit eine Leerformel. (vgl. [Abschnitt 4](#pragmatismus)).
 
 #### Der Regelutilitarismus {#regelutilitarismus}
 
@@ -315,9 +160,22 @@ Der Regelutilitarismus beurteilt Handlungen anhand allgemeiner Regeln, deren Bef
 
 Was aber, wenn im Einzelfall der Bruch eines Versprechens selbst unter Berücksichtigung sämtlicher langfristiger Konsequenzen den Gesamtnutzen erhöht? Besteht man auf der Einhaltung der Regel, verzichtet man im Einzelfall auf die Nutzenmaximierung. Gestattet man hingegen immer dann eine Ausnahme, wenn dadurch der Gesamtnutzen erhöht wird, gelangt man wieder zum Handlungsutilitarismus.
 
-#### Welche Form des Utilitarismus vertritt Veit? {#veits-utilitarismus}
+#### Der effektive Altruismus {#effektiver-altruismus}
 
-Veit scheint eine Form des Präferenzutilitarismus zu vertreten. So begründet er seine Vorliebe für den Utilitarismus unter anderem damit, dass dieser sich daran orientiere, was das Leben der einzelnen Menschen aus ihrer eigenen Sicht verbessere. Allerdings betrachtet er neben der Befriedigung individueller Präferenzen auch positive mentale Zustände als maßgeblich (Veit 2026b, Abs. 5–7).
+Der effektive Altruismus verfolgt das Ziel, mithilfe wissenschaftlicher Erkenntnisse und rationaler Abwägungen die verfügbaren Ressourcen möglichst wirkungsvoll zum Wohle anderer einzusetzen (Singer 2015).
+
+Peter Singer selbst schreibt, wir sollten so lange spenden, bis wir durch eine weitere Spende uns selbst oder unseren Angehörigen ebenso viel Leid zufügten, wie wir anderen dadurch ersparten. Dies würde seinen eigenen Ausführungen zufolge bedeuten, unseren materiellen Lebensstandard annähernd auf den eines damaligen bengalischen Flüchtlings zu reduzieren (Singer 1972, S. 241).
+
+Nach Singer muss man auch das Leid der Tiere mit einbeziehen. Man soll also möglichst viel erwirtschaften und nahezu alles weggeben. Leben soll man wie ein mittelalterlicher Mönch in seiner Klause und vegan essen wie ein Jaina.
+
+Und weshalb überhaupt eigene Kinder bekommen, wenn sich mit den dafür erforderlichen Mitteln andernorts wesentlich mehr Leid verhindern ließe?
+
+Würden die europäischen Gesellschaften dieses Prinzip selbst verfolgen, während die von ihnen unterstützten Gesellschaften es ablehnten, förderten sie damit ihre eigene demografische und kulturelle Verdrängung. Mit der europäischen Zivilisation verschwände schließlich auch der von ihr praktizierte effektive Altruismus.
+
+
+#### Welchen Utilitarismus vertritt Veit? {#veits-utilitarismus}
+
+Veit erklärt selbst nicht ausdrücklich, welche Form des Utilitarismus er vertritt. Er scheint eine Kombination aus hedonistischem Utilitarismus, Präferenzutilitarismus und Handlungsutilitarismus zu vertreten. Maßgeblich seien sowohl positive mentale Zustände als auch die Befriedigung individueller Präferenzen. Entscheidend sei, was das Leben der Einzelnen aus ihrer eigenen Sicht verbessere (Veit 2026b, Abs. 5–7).
 
 Beide Maßstäbe können einander widersprechen. Jemand kann beispielsweise ausdrücklich die Wahrheit erfahren wollen, obwohl er weiß, dass ihn diese dauerhaft unglücklicher machen wird. Erfährt er die Wahrheit, ist seine Präferenz befriedigt, sein Wohlbefinden hingegen vermindert. Welcher der beiden Maßstäbe hat nun Vorrang?
 
@@ -325,25 +183,23 @@ Veit bezieht darüber hinaus ausdrücklich andere empfindungsfähige Tiere in se
 
 Aus der Tatsache, dass andere Lebewesen ebenfalls Freude und Leid empfinden und eigene Interessen verfolgen, folgt allerdings keineswegs, dass jeder Einzelne das Wohlbefinden sämtlicher empfindungsfähiger Lebewesen maximieren soll.
 
-#### Der effektive Altruismus {#effektiver-altruismus}
+In seinem Aufsatz *Why Effective Altruists (And Everyone Else) Should Become Nihilists* erklärt Veit, als bekennender Utilitarist den Zielen des effektiven Altruismus nahezustehen (Veit 2026a). In einem weiteren Aufsatz vom 10. Oktober 2026 kritisiert er die Vertreter des effektiven Altruismus sogar dafür, dass sie ihm zu wenig utilitaristisch seien (Veit 2026d).
 
-Der effektive Altruismus versucht, anhand wissenschaftlicher Erkenntnisse und rationaler Abwägungen die verfügbaren Ressourcen möglichst wirkungsvoll zum Wohle anderer einzusetzen (Singer 2015). Er lässt sich mit unterschiedlichen ethischen Theorien verbinden.
+Veit fordert demnach eine noch radikalere Anwendung des utilitaristischen Maximierungsprinzips innerhalb des effektiven Altruismus.
 
-Veit erklärt in einem weiteren Aufsatz vom 10. Oktober 2026 ausdrücklich, weshalb er zögere, sich selbst als effektiven Altruisten zu bezeichnen. Ausgerechnet sein Utilitarismus sei einer der Gründe dafür. Er wünsche sich, dass die Vertreter des effektiven Altruismus wesentlich utilitaristischer wären (Veit 2026d).
+Diese Forderung scheint er aber genauso wie die Forderung nach Abschaffung der Moral ausschließlich an andere zu richten.
 
-Veit vertritt demnach die Ziele des effektiven Altruismus und fordert eine konsequentere Ausrichtung an utilitaristischen Prinzipien.
+Dass moralische Werturteile mit objektivem Geltungsanspruch ausnahmslos falsch seien, gilt offensichtlich nur für die Werturteile der anderen. Ebenso die Forderung, auf moralische Urteile und Vorschriften zu verzichten. Mit welcher Selbstverständlichkeit Veit selbst ein moralisches Werturteil nach dem anderen fällt und anderen vorschreibt, wie sie zu leben und die Gesellschaft zu organisieren hätten, ist mit seinen eigenen Aussagen unvereinbar. Veit verwickelt sich damit gleich mehrfach in performative Widersprüche.
 
-Wie sich vorhandene Mittel möglichst wirkungsvoll zur Erreichung eines bestimmten Ziels einsetzen lassen, ist eine empirische Frage. Weshalb ich diese Mittel überhaupt zur Maximierung des Wohlergehens anderer einsetzen soll, bleibt damit vollständig unbeantwortet.
+Auch die Forderung, die eigenen Präferenzen dem größtmöglichen Gesamtnutzen unterzuordnen und gegebenenfalls das eigene Glück und seine Präferenzen dafür zu opfern, scheint für Veit selbst keine Gültigkeit zu besitzen.
 
-### Form des Utilitarismus alt {#formen-utilitarismus}
+In seinem Aufruf *My Job Is At Risk* beklagt Veit die Gefährdung seines Arbeitsplatzes an der Universität. Er würde dort gerne bis weit in sein siebtes Lebensjahrzehnt lehren und forschen. Sollte ihm dies nicht vergönnt sein, möchte er seinen Substack als alternative Erwerbsquelle ausbauen (Veit 2026e).
 
-Der *klassische Utilitarismus* fordert die Maximierung des gesamten Glücks und die Minimierung des gesamten Leids aller Betroffenen. Während Bentham (1789) Lust und Schmerz quantitativ zu erfassen versucht, unterscheidet Mill (1861) zusätzlich zwischen qualitativ höher- und minderwertigen Freuden.
+Die Frage, mit welcher beruflichen Tätigkeit er selbst den größtmöglichen Nutzen für die Gesellschaft erzielen könnte, stellt er in seinem gesamten Aufruf kein einziges Mal.
 
-Der *Präferenzutilitarismus* hingegen erhebt die Befriedigung der Präferenzen aller Betroffenen zum Maßstab moralischer Entscheidungen. Je nachdem, ob einzelne Handlungen oder allgemeine Handlungsregeln hinsichtlich ihrer Konsequenzen beurteilt werden, unterscheidet man außerdem zwischen Handlungs- und Regelutilitarismus.
+Wie in einem eigenen Beitrag ausführlicher dargelegt, halte ich es für Schmarotzertum, sich von einer Gesellschaft für die Verbreitung derartiger Sophistereien aushalten zu lassen und ihren Mitgliedern gleichzeitig vorzuschreiben, wie sie ihre Arbeitskraft und ihr Vermögen zum Wohle anderer einzusetzen hätten. Ob als Universitätsdozent oder als Influencer, ist dabei nebensächlich.
 
-Veit nennt sowohl positive mentale Zustände als auch die Befriedigung individueller Präferenzen, ohne sich auf eine dieser Varianten festzulegen. Andere empfindungsfähige Tiere bezieht er ausdrücklich ein. Darin bestehen Parallelen zu Peter Singers Tierethik und zu Sam Harris’ Forderung nach einer Maximierung des Wohlbefindens bewusster Lebewesen (Singer 1975, 1993, Harris 2010).
-
-In seinem früheren Aufsatz *Why Effective Altruists (And Everyone Else) Should Become Nihilists* erklärt Veit zudem ausdrücklich, dass er als bekennender Utilitarist den Zielen des effektiven Altruismus nahestehe (Veit 2026a). Dieser versucht, anhand wissenschaftlicher Erkenntnisse und rationaler Abwägungen die verfügbaren Ressourcen möglichst wirkungsvoll zum Wohle anderer einzusetzen (Singer 2015).
+Für die Verwirklichung seiner eigenen Präferenzen sollen die anderen auch noch bezahlen.
 
 ### Wie begründet Veit seinen Utilitarismus? {#begruendung-utilitarismus}
 
@@ -353,11 +209,11 @@ Eine persönliche Anekdote und ein Geschmacksurteil sollen uns von der Überlege
 
 Durch die Gegenüberstellung von Deontologie und Utilitarismus suggeriert er zudem eine falsche Dichotomie. Die übrigen Alternativen erledigt er mit dem Nebensatz „or whatever other alternatives were being discussed“, ohne auch nur eine davon zu benennen (Veit 2026b, Abs. 5).
 
-Ein weniger wohlwollender Leser könnte auf die Idee kommen, Veit habe sich mit diesen Alternativen überhaupt nicht näher beschäftigt, insbesondere mit der *Nikomachischen Ethik* des Aristoteles.
+Ein weniger wohlwollender Leser könnte auf die Idee kommen, Veit habe sich mit diesen Alternativen überhaupt nicht näher beschäftigt, insbesondere nicht mit der *Nikomachischen Ethik* des Aristoteles.
 
 Als weiteren Grund für seine Vorliebe nennt Veit den Naturalismus des Utilitarismus.
 
-Dass eine objektive Ethik naturalistisch sein muss, ergibt sich bereits daraus, dass sie überprüfbare Aussagen über die Realität ermöglichen soll. Weshalb ausgerechnet die Maximierung des Wohlbefindens oder der Präferenzbefriedigung aller empfindungsfähigen Lebewesen das oberste Ziel unseres Handelns sein sollte, folgt daraus allerdings nicht.
+Dass eine objektive Ethik naturalistisch sein muss, ergibt sich bereits daraus, dass sie überprüfbare Aussagen über die Realität ermöglichen soll. Daraus auf die Richtigkeit des Utilitarismus zu schließen, ist ein Fehlschluss, denn er ist keineswegs die einzig mögliche naturalistische Ethik.
 
 ### Die beiden unbegründeten Grundannahmen des Utilitarismus {#grundannahmen-utilitarismus}
 
@@ -373,31 +229,38 @@ Der zweite Fehler besteht in der Verallgemeinerung des Maximierungsprinzips.
 
 Mill versucht im vierten Kapitel seines *Utilitarianism* aus der Tatsache, dass jeder Mensch sein eigenes Glück anstrebt, abzuleiten, dass das allgemeine Glück ein Gut für die Gesamtheit aller Menschen sei.
 
-Selbst wenn das eigene Glück das oberste Ziel jedes einzelnen Menschen wäre, folgte daraus keineswegs, dass jeder Mensch die Summe des Glücks aller Menschen maximieren sollte. Noch weniger folgt daraus die Forderung, sämtliche empfindungsfähigen Tiere einzubeziehen.
+Selbst wenn das eigene Glück das oberste Ziel jedes einzelnen Menschen wäre, folgte daraus nicht, dass jeder Mensch die Summe des Glücks aller Menschen maximieren sollte. Noch weniger folgt daraus die Forderung, sämtliche empfindungsfähigen Tiere einzubeziehen.
 
 Beide Grundannahmen werden dogmatisch gesetzt. Veit begeht damit selbst jenen Fehler, den er den Vertretern anderer Ethiken wiederholt vorwirft.
 
-### Utilitarismus und Linienfitness {#utilitarismus-linienfitness}
-
-Wie im [vorherigen Abschnitt](#wertbegriff) dargelegt, ist die Linienfitness das objektive Oberziel eines jeden Lebewesens. Jedes Lebewesen ist dabei auf den Fortbestand und die Reproduktion seiner eigenen genealogischen Linie ausgerichtet.
-
-Dass sämtliche Lebewesen dieselbe Art von Oberziel besitzen, bedeutet keineswegs, dass sie ein gemeinsames Gesamtziel verfolgen.
-
-Die Maximierung des allgemeinen Wohlbefindens kann mit der Förderung der eigenen Linienfitness übereinstimmen, ihr aber ebenso widersprechen (vgl. [Abschnitt 5](#opferung)).
-
-Dieses Problem betrifft insbesondere die utilitaristische Variante des effektiven Altruismus mit ihrer Forderung nach unparteiischer Berücksichtigung der Interessen aller Betroffenen.
-
-Daraus folgt weder, dass Glück schädlich sei, noch, dass man anderen Menschen oder Tieren nicht helfen solle. Kooperation, gegenseitige Unterstützung und altruistisches Verhalten können unter zahlreichen Randbedingungen die eigene Linienfitness fördern.
-
-Aus der Möglichkeit, anderen wirksam zu helfen, folgt jedoch keine allgemeine Verpflichtung, die verfügbaren Ressourcen dort einzusetzen, wo sie unabhängig von den eigenen Interessen und denen der eigenen Nachkommen den größtmöglichen Gesamtnutzen erzielen.
-
-Eine ausführlichere Kritik findet sich in meinem Artikel *Der Irrtum des Utilitarismus* (Delor 2026b).
+Eine ausführliche Kritik des Utilitarissmus findet sich in meinem Artikel [Der Irrtum des Utilitarismus](https://philosophie-delor.github.io/de/critics/utilltarissmus/)  (Delor 2026b).
 
 ### Widersprüche in Veits Argumentation {#widersprueche-utilitarismus}
 
 Veit selbst äußert sein Unverständnis darüber, wie Utilitaristen von den subjektiven Werten einzelner Lebewesen zu dem gelangen, was vom Standpunkt des Universums aus objektiv wertvoll sein soll (Veit 2026b, Abs. 6–7). Dabei übersieht er, dass bereits das utilitaristische Maximierungsprinzip eben diesen Standpunkt voraussetzt. Die Forderung, die Summe der subjektiven Werte aller Lebewesen zu maximieren, ergibt sich aus keiner dieser individuellen Wertungen. Sie wird von außen an die einzelnen Lebewesen gestellt.
 
-## 4. Der Pragmatismus als Versteck für Dogmen {#pragmatismus}
+
+## Der Irrtum des Utilitarismus und die Lösung des Sein-Sollen-Problems {#sein-sollen}
+
+Warum empfinden wir überhaupt Freude und Leid? Warum riskieren Menschen ihr eigenes Leben für ihre Kinder? Warum können uns Verhaltensweisen belohnen, mit denen wir unsere Lebensgrundlagen zerstören?
+
+Die Entstehung unserer Präferenzen ist selbst erklärungsbedürftig (vgl. [Abschnitt 3](#utilitarismus)).
+
+Dass weder Humes Begründungsforderung noch der naturalistische Fehlschluss eine prinzipielle Sperre gegen eine naturalistische Ethik darstellen, bedeutet keineswegs, dass jeder beliebige Schluss vom Sein auf ein Sollen gültig wäre. Die definitorische Gleichsetzung des Guten mit Wohlbefinden oder Präferenzbefriedigung bleibt ein definitorischer Fehlschluss.
+
+In meinem Aufsatz *Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie* rekonstruiere ich ausgehend vom relationalen Wertbegriff das Sollen als zielrelativen ophelischen Operator. Eine Handlung soll unter gegebenen Randbedingungen genau dann ausgeführt werden, wenn sie das betreffende Ziel fördert.
+
+Da instrumentelle Ziele ihrerseits übergeordneten Zielen dienen, stellt sich die Frage nach dem obersten Ziel. Aristoteles kam mit seiner Eudaimonia der Lösung bereits erstaunlich nahe. Allerdings ist auch das gelingende Lebenauch nur ein proximaler Indikator für die Erreichung eines übergeordneten Ziels.
+
+Dieses Oberziel muss anhand der tatsächlichen Zielstruktur lebender Systeme empirisch rekonstruiert werden. Da sämtliche Lebewesen einschließlich ihrer Bedürfnisse und Dispositionen durch Evolution entstanden sind, muss sich auch ihre Zielstruktur evolutionstheoretisch erklären lassen.
+
+Erblich variierende Eigenschaften führen unter gegebenen Umweltbedingungen zu unterschiedlichem Reproduktionserfolg. Über Generationen setzen sich bevorzugt jene Varianten durch, deren Dispositionen den langfristigen Fortbestand und die Reproduktion ihrer genealogischen Linie begünstigen.
+
+Auf dieser Grundlage lässt sich die Linienfitness als teleonomisches Oberziel aller Lebewesen rekonstruieren. Sowohl diese Rekonstruktion als auch die daraus abgeleiteten Handlungsempfehlungen bleiben empirisch überprüfbar und kritisierbar.
+
+Jedes Lebewesen ist auf die Fitness seiner eigenen genealogischen Linie ausgerichtet. Daraus ergeben sich unter unterschiedlichen Randbedingungen sowohl Kooperation als auch Interessenkonflikte.
+
+## Der Pragmatismus als Versteck für Dogmen {#pragmatismus}
 
 Wie bereits in der [Einleitung](#einleitung) erwähnt, glaubt Veit, den Widerspruch zwischen seinem moralischen Nihilismus und seinem Utilitarismus durch die Berufung auf den Pragmatismus auflösen zu können. Er habe den Utilitarismus niemals als Ausdruck der einzig wahren Moral verstanden. Er halte ihn lediglich für die pragmatisch beste Lösung zur Organisation einer funktionierenden Gesellschaft (Veit 2026b, Abs. 10 und 17).
 
@@ -417,7 +280,7 @@ Auch eine Diktatur kann gesellschaftliche Abläufe hervorragend koordinieren und
 
 Bevor man eine Kosten-Nutzen-Analyse durchführen kann, muss man ebenfalls bereits wissen, was für wen als Kosten und was als Nutzen gilt und wie die Kosten des einen gegenüber dem Nutzen eines anderen zu gewichten sind.
 
-Die von Veit vorgeschlagenen Werkzeuge setzen also bereits die Beantwortung jener Wertfragen voraus, die er mit ihrer Hilfe zu lösen vorgibt.
+Die von Veit vorgeschlagenen Werkzeuge setzen also objektive moralische Werte voraus, deren Existenz er bestreitet, und zugleich die Lösung eben jener Probleme, die er mit ihrer Hilfe zu lösen vorgibt.
 
 Veit bestreitet die Existenz objektiver moralischer Werte und schmuggelt sie durch die Hintertür gleich wieder ein. Die Maximierung des allgemeinen Wohlbefindens setzt er stillschweigend als allgemeingültigen Wertmaßstab voraus, anhand dessen er anschließend die praktische Überlegenheit des Utilitarismus gegenüber allen anderen ethischen Theorien zu begründen versucht. Er setzt also bereits die Gültigkeit des utilitaristischen Maximierungsprinzips voraus, um dessen Gültigkeit zu begründen. Ein klassischer Zirkelschluss.
 
@@ -432,6 +295,10 @@ Veit behauptet zudem, der Utilitarismus mache die unvermeidlichen Abwägungen zw
 ### Vom metaphysischen Luftschloss zum metaphysischen Bunker {#metaphysischer-bunker}
 
 Veit wirft anderen Moralphilosophen vor, metaphysische Luftschlösser ohne jeden Bezug zur Realität zu errichten, um ihre persönlichen Wertvorstellungen zu rechtfertigen. Dem Utilitarismus bescheinigt er hingegen die geringsten metaphysischen Schwierigkeiten (Veit 2026b, Abs. 5–7).
+
+Der Utilitarismus ist eine normative Ethik und als solche keine metaphysische oder ontologische Theorie. Er lässt sich unter den verschiedensten metaphysischen Grundannahmen vertreten. Veit schreibt dem Utilitarismus hier einen vermeintlichen Vorzug seiner eigenen pragmatischen Begründung zu. Ein Kategorienfehler, der einem promovierten Philosophiedozenten nicht unterlaufen dürfte.
+
+Mit seinem Pragmatismus glaubt Veit, auf metaphysische Grundannahmen verzichten zu können. Tatsächlich schmuggelt er diese durch die Hintertür wieder ein. Bereits die Behauptung, es gebe keine objektiven moralischen Werte, ist eine ontologische und damit metaphysische Aussage. Die Ontologie ist jener Teil der Metaphysik, der sich mit der Frage beschäftigt, was existiert und was nicht.
 
 Es gibt keine Theorie ohne metaphysische Grundannahmen. Bereits die Untersuchung der praktischen Konsequenzen unseres Handelns setzt die Existenz einer von unseren Vorstellungen unabhängigen Realität und gesetzmäßiger Zusammenhänge innerhalb dieser Realität voraus.
 
@@ -449,7 +316,7 @@ Auf diese Weise beansprucht er uneingeschränkte Geltung für einen Maßstab, de
 
 Der Widerspruch zwischen seinem moralischen Nihilismus und seinem Utilitarismus besteht unverändert fort. Seine vermeintliche Auflösung ist ein Beweis durch Behauptung.
 
-## 5. Die Opferung subjektiver Werte auf dem Altar des Utilitarismus {#opferung}
+## Die Opferung subjektiver Werte auf dem Altar des Utilitarismus {#opferung}
 
 Veit wirft den nichtutilitaristischen Ethiken vor, die tatsächlichen subjektiven Werte der Menschen auf dem Altar vermeintlich objektiver, in Wahrheit fiktiver Werte zu opfern. Er bezeichnet sie als Diktaturen, deren Propagandaminister jede Kritik und jeden Hinweis auf notwendige Abwägungen für unmoralisch erklärten (Veit 2026b, Abs. 8–9 und 23, Veit 2026c, 8:10–8:34).
 
@@ -473,13 +340,11 @@ Warum zur Hölle sollte ich dem zustimmen?
 
 Veit opfert meine tatsächlichen subjektiven Werte auf dem Altar seines Maximierungsprinzips. Woher dieses seinen Vorrang gegenüber meinen Interessen bezieht, erklärt er mit keinem Wort.
 
-Aus der Tatsache, dass jeder Mensch sein eigenes Wohlbefinden anstrebt, folgt weder, dass er dieses maximieren soll, noch, dass er das Wohlbefinden sämtlicher empfindungsfähiger Lebewesen maximieren soll.
+Selbst wenn das eigene Wohlbefinden der oberste Maßstab menschlichen Handelns wäre, folgte daraus noch lange nicht, dass man es maximieren soll. Erst recht folgte daraus keine Verpflichtung, das Wohlbefinden sämtlicher empfindungsfähiger Lebewesen zu maximieren.
 
-## 6. Die objektive Theorie des richtigen Urlaubs {#urlaub}
+## Die objektive Theorie des richtigen Urlaubs {#urlaub}
 
-Veit veranschaulicht seine Kritik an objektiven Moralvorstellungen anhand einer Gruppe von Freunden, die gemeinsam Urlaub machen möchte. Der eine möchte Ski fahren, der andere ans Meer, ein weiterer sich ausruhen und der vierte feiern. Nun entwickle einer von ihnen eine objektive Theorie des richtigen Urlaubs, die zufällig seinem persönlichen Wunsch entspreche.
-
-So erscheine dem moralischen Nihilisten die moralphilosophische Diskussion (Veit 2026b, Abs. 25–26).
+Veit veranschaulicht seine Kritik an objektiven Moralvorstellungen anhand einer Gruppe von Freunden, die gemeinsam Urlaub machen möchte. Der eine möchte Ski fahren, der andere ans Meer, ein weiterer sich ausruhen und der vierte feiern. Nun entwickle einer von ihnen eine objektive Theorie des richtigen Urlaubs, die zufällig seinem persönlichen Wunsch entspreche. (Veit 2026b, Abs. 25–26).
 
 Die Freunde könnten sich durchaus darüber einig sein, dass der Urlaub ihrer Erholung dienen soll. Welche Form des Urlaubs diesem Ziel am besten dient, hängt von den jeweiligen Lebensumständen und Bedürfnissen ab. Darüber können sich die Beteiligten sogar hinsichtlich ihrer eigenen Person irren.
 
@@ -489,7 +354,7 @@ Folgt daraus, dass es keine objektiv angemessene Nahrungsmenge geben kann?
 
 Veit verwechselt Objektivität mit der Unabhängigkeit von den jeweiligen Randbedingungen.
 
-## 7. Die Berufung auf Mackie, Bentham und Mill {#mackie-bentham-mill}
+## Die Berufung auf Mackie, Bentham und Mill {#mackie-bentham-mill}
 
 Veit behauptet, John Leslie Mackie habe die Ethik von ihren problematischen Bestandteilen bereinigt und einen pragmatischen Rest übrig gelassen, der dem Utilitarismus ziemlich nahekomme. Dazu zitiert er eine Passage, in der Mackie seinen Ansatz in einem sehr weiten Sinne als regelutilitaristisch bezeichnet (Veit 2026b, Abs. 28–29).
 
@@ -509,33 +374,8 @@ Dass sich Bentham und Mill nicht ausdrücklich zum Nihilismus bekannten, erklär
 
 Mit dieser Methode lässt sich nahezu jedem historischen Philosophen jede beliebige Position zuschreiben.
 
-## 8. Der Irrtum des Utilitarismus und die Lösung des Sein-Sollen-Problems {#sein-sollen}
 
-Warum empfinden wir überhaupt Freude und Leid? Warum riskieren Menschen ihr eigenes Leben für ihre Kinder? Warum können uns Verhaltensweisen belohnen, mit denen wir unsere Lebensgrundlagen zerstören?
-
-Die Entstehung unserer Präferenzen ist selbst erklärungsbedürftig (vgl. [Abschnitt 3](#utilitarismus)).
-
-Dass weder Humes Begründungsforderung noch der naturalistische Fehlschluss eine prinzipielle Sperre gegen eine naturalistische Ethik darstellen, bedeutet keineswegs, dass jeder beliebige Schluss vom Sein auf ein Sollen gültig wäre. Die definitorische Gleichsetzung des Guten mit Wohlbefinden oder Präferenzbefriedigung bleibt ein definitorischer Fehlschluss.
-
-Der Aufsatz *Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie* rekonstruiert ausgehend vom relationalen Wertbegriff das Sollen als zielrelativen ophelischen Operator.
-
-$$
-O_{G,K}(a)\leftrightarrow\operatorname{Fördert}(a,G,K)
-$$
-
-Eine Handlung soll unter gegebenen Randbedingungen genau dann ausgeführt werden, wenn sie das betreffende Ziel fördert.
-
-Da instrumentelle Ziele ihrerseits übergeordneten Zielen dienen, stellt sich die Frage nach dem obersten Ziel. Aristoteles kam mit seiner Eudaimonia der Lösung bereits erstaunlich nahe. Allerdings ist auch das gelingende Leben ein proximaler Indikator für die Erreichung eines übergeordneten Ziels.
-
-Dieses Oberziel muss anhand der tatsächlichen Zielstruktur lebender Systeme empirisch rekonstruiert werden. Da sämtliche Lebewesen einschließlich ihrer Bedürfnisse und Dispositionen durch Evolution entstanden sind, muss sich auch ihre Zielstruktur evolutionstheoretisch erklären lassen.
-
-Erblich variierende Eigenschaften führen unter gegebenen Umweltbedingungen zu unterschiedlichem Reproduktionserfolg. Über Generationen setzen sich bevorzugt jene Varianten durch, deren Dispositionen den langfristigen Fortbestand und die Reproduktion ihrer genealogischen Linie begünstigen.
-
-Auf dieser Grundlage lässt sich die Linienfitness als teleonomisches Oberziel aller Lebewesen rekonstruieren. Sowohl diese Rekonstruktion als auch die daraus abgeleiteten Handlungsempfehlungen bleiben empirisch überprüfbar und kritisierbar.
-
-Jedes Lebewesen ist auf die Fitness seiner eigenen genealogischen Linie ausgerichtet. Daraus ergeben sich unter unterschiedlichen Randbedingungen sowohl Kooperation als auch Interessenkonflikte.
-
-## 9. Das Ende der Moralphilosophie? {#ende}
+## Das Ende der Moralphilosophie? {#ende}
 
 Veit hält mit der Anerkennung des moralischen Nihilismus die Metaethik für erledigt. Die normative Ethik könne vollständig durch empirische Untersuchungen darüber ersetzt werden, wie sich unsere Konflikte am besten lösen ließen (Veit 2026b, Abs. 35–37).
 
@@ -657,3 +497,6 @@ https://www.jstor.org/stable/2265052
 
 Veit, Walter (2026d). *New Objection to Utilitarianism: Jeremy Bentham Was Autistic. Effective Altruism, Neurodiversity, and Epistemic Injustice*. Substack, 10. Oktober 2026.
 https://walterveit.substack.com/p/new-objection-to-utilitarianism-jeremy
+
+Veit, Walter (2026e). *My Job Is At Risk*. Substack, 21. Dezember 2026.  
+https://walterveit.substack.com/p/my-job-is-at-risk
