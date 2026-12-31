@@ -19,6 +19,7 @@ categories:
   - Moralische Irrtumstheorie
   - Utilitarismus
   - Pragmatismus
+  - Sophisterei
 description: "Walter Veit will jeden Moralismus abschaffen außer seinem eigenen. Er bestreitet die Existenz objektiver moralischer Werte, schreibt uns aber vor, die Gesellschaft nach seinen utilitaristischen Prinzipien zu organisieren. Diesen Widerspruch kaschiert er mit Sophisterei und nennt das Pragmatismus."
 params:
   bookToC: true
@@ -72,19 +73,19 @@ In seinem Fachaufsatz von 2024 begründet Veit seine Auffassung im Anschluss an 
 
 Dem letzten Satz ist zuzustimmen. Selbst Menschen mit denselben Wünschen können unter unterschiedlichen Randbedingungen oder aufgrund unterschiedlicher Überzeugungen zu verschiedenen Entscheidungen gelangen. Stimmen hingegen sämtliche entscheidungsrelevanten Voraussetzungen überein, müssen sie bei fehlerfreiem Denken zum selben Urteil und, sofern es eine eindeutig beste Handlungsoption gibt, auch zur selben Entscheidung gelangen.
 
-Auch Joyce ist insofern zuzustimmen, als das, was ein Mensch tun soll, seinen bewussten Wünschen durchaus widersprechen kann. Daraus folgt jedoch keineswegs, dass es keine objektiven Werte geben könne. Denn ob eine Handlung für ein Lebewesen von Wert ist, hängt davon ab, inwieweit sie dessen tatsächliche Ziele fördert, letztlich sein evolutionär bestimmtes Oberziel (vgl. *Die Lösung des Sein-Sollen-Problems*, Abschnitt 5.9).
+Auch Joyce ist insofern zuzustimmen, als das, was ein Mensch tun soll, seinen bewussten Wünschen durchaus widersprechen kann. Daraus folgt jedoch keineswegs, dass es keine objektiven Werte geben könne. Denn ob eine Handlung für ein Lebewesen von Wert ist, hängt davon ab, inwieweit sie dessen tatsächliche Ziele fördert, letztlich sein evolutionär bestimmtes Oberziel (vgl. [*Die Lösung des Sein-Sollen-Problems*](https://doi.org/10.5281/zenodo.18910002), Abschnitt 5.9).
 
 Weshalb ein zielrelatives Werturteil objektiv gültig sein kann, behandle ich in [Abschnitt 2](#wertbegriff), weshalb die tatsächlichen Ziele eines Lebewesens keineswegs mit seinen bewussten Wünschen übereinstimmen müssen, in [Abschnitt 4](#sein-sollen).
 
 Zunächst sind vier verbreitete Einwände gegen eine objektive naturalistische Ethik zu prüfen. Veit selbst führt sie in seinem Substack-Aufsatz nicht aus.
 
-### Das Sein-Sollen-Problem {#sein-sollen-problem}
+### [Das Sein-Sollen-Problem](https://doi.org/10.5281/zenodo.18910002) {#sein-sollen-problem}
 
 Hume verlangt, den Übergang von Seinsaussagen zu Sollensaussagen zu erklären und zu begründen (Hume 1740, 3.1.1.27). Aus dieser Forderung entwickelte sich im Laufe der Zeit das Dogma, ein solcher Übergang sei prinzipiell unmöglich.
 
 Wiederholt wurde versucht, diese Unmöglichkeit formal zu beweisen (Schurz 1997, Russell 2023, Gratzl und Pavlović 2023). Die Beweise zeigen jedoch lediglich, dass ein solcher Übergang unter den jeweils vorausgesetzten logischen und semantischen Bedingungen unmöglich ist. Damit ist allenfalls die Ungeeignetheit der untersuchten Systeme für die gesuchte Lösung nachgewiesen.
 
-Seit März 2026 liegt mit meinem Aufsatz *Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie* eine Lösung vor. Darin leite ich aus Aussagen darüber, auf welches Ziel ein Lebewesen tatsächlich ausgerichtet ist und welche Handlungen dieses Ziel unter den gegebenen Bedingungen fördern, ab, was es tun soll, ohne dabei eine moralische Prämisse vorauszusetzen. Damit ist die allgemeine Unmöglichkeitsthese widerlegt. Auch die genannten Beweisversuche untersuche ich dort im Einzelnen (Delor 2026a, Abschn. 3, 5 und 7).
+Seit März 2026 liegt mit meinem Aufsatz [*Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie*](https://doi.org/10.5281/zenodo.18910002) eine Lösung vor. Darin leite ich aus Aussagen darüber, auf welches Ziel ein Lebewesen tatsächlich ausgerichtet ist und welche Handlungen dieses Ziel unter den gegebenen Bedingungen fördern, ab, was es tun soll, ohne dabei eine moralische Prämisse vorauszusetzen. Damit ist die allgemeine Unmöglichkeitsthese widerlegt. Auch die genannten Beweisversuche untersuche ich dort im Einzelnen (Delor 2026a, Abschn. 3, 5 und 7).
 
 Veit hätte den Aufsatz mit der Suchmaschine seiner Wahl finden können.
 
@@ -100,7 +101,7 @@ Moore setzt dabei voraus, dass das Gute eine Eigenschaft ist, die einer Sache an
 
 Evolutionäre Debunking-Argumente sollen die Verlässlichkeit unserer moralischen Urteile hinsichtlich objektiver moralischer Wahrheiten infrage stellen. Natürliche Selektion begünstige den Fortpflanzungserfolg, unabhängig davon, ob unsere moralischen Überzeugungen wahr seien (Street 2006, Joyce 2006).
 
-Diese Argumentation setzt bereits voraus, dass die gesuchten normativen Wahrheiten unabhängig von den evolutionären Zusammenhängen bestehen, aus denen unsere Wertungen hervorgegangen sind. Lässt sich hingegen der normative Maßstab selbst aus der evolutionär entstandenen Zielstruktur lebender Systeme rekonstruieren, wie in meinem Aufsatz gezeigt, entfällt die Voraussetzung dieses Einwands.
+Diese Argumentation setzt bereits voraus, dass die gesuchten normativen Wahrheiten unabhängig von den evolutionären Zusammenhängen bestehen, aus denen unsere Wertungen hervorgegangen sind. Lässt sich hingegen der normative Maßstab selbst aus der evolutionär entstandenen Zielstruktur lebender Systeme rekonstruieren, wie in [meinem Aufsatz](https://doi.org/10.5281/zenodo.18910002) gezeigt, entfällt die Voraussetzung dieses Einwands.
 
 ### Mackies Argument der Absonderlichkeit {#argument-der-absonderlichkeit}
 
@@ -110,7 +111,7 @@ Die Annahme, ein objektiv gültiges moralisches Urteil müsse zwangsläufig hand
 
 Auch Brink (1984) kritisierte die vermeintliche Notwendigkeit einer intrinsisch motivierenden Wirkung objektiver moralischer Tatsachen.
 
-Ebenso wenig benötigen wir ein besonderes Erkenntnisvermögen zur Feststellung objektiver Werte. Wie Finlay (2008) in *The Error in the Error Theory* darlegt und wie auch in meinem Aufsatz zum Sein-Sollen-Problem gezeigt wird, sind Werte relational. Ob eine Handlung unter gegebenen Randbedingungen die Erreichung eines bestimmten Ziels fördert, lässt sich mit denselben wissenschaftlichen Methoden untersuchen wie jeder andere Kausalzusammenhang.
+Ebenso wenig benötigen wir ein besonderes Erkenntnisvermögen zur Feststellung objektiver Werte. Wie Finlay (2008) in *The Error in the Error Theory* darlegt und wie auch in [meinem Aufsatz zum Sein-Sollen-Problem](https://doi.org/10.5281/zenodo.18910002) gezeigt wird, sind Werte relational. Ob eine Handlung unter gegebenen Randbedingungen die Erreichung eines bestimmten Ziels fördert, lässt sich mit denselben wissenschaftlichen Methoden untersuchen wie jeder andere Kausalzusammenhang.
 
 ### Die Konsequenz des moralischen Nihilismus {#konsequenz-nihilismus}
 
@@ -136,13 +137,13 @@ Veit erkennt durchaus, dass Werte immer an ein Subjekt gebunden sind (Veit 2026b
 
 Veit begeht dabei einen Kategorienfehler, der in der Metaethik sehr häufig anzutreffen ist. Er schließt von der ontologischen Subjektivität der Werte auf die epistemische Subjektivität der Werturteile.
 
-Etwas kann immer nur für ein Subjekt im Hinblick auf das Erreichen eines Ziels wertvoll sein (ontologisch subjektiv). Ob es unter gegebenen Randbedingungen tatsächlich das Erreichen dieses Ziels fördert, lässt sich unabhängig von persönlichen Meinungen überprüfen (epistemisch objektiv). Man kann sich darüber irren, was für einen selbst von Wert ist (Delor 2026a, Abschn. 2.2.5).
+Etwas kann immer nur für ein Subjekt im Hinblick auf das Erreichen eines Ziels wertvoll sein (ontologisch subjektiv). Ob es unter gegebenen Randbedingungen tatsächlich das Erreichen dieses Ziels fördert, lässt sich unabhängig von persönlichen Meinungen überprüfen (epistemisch objektiv). Man kann sich darüber irren, was für einen selbst von Wert ist ([Delor 2026a](https://doi.org/10.5281/zenodo.18910002), Abschn. 2.2.5).
 
 Wer nach objektiven Werten sucht, die unabhängig von irgendwelchen Lebewesen und deren Zielen existieren, wird solche weder in der Natur noch in irgendeinem platonischen Ideenhimmel finden.
 
 Die beste Rekonstruktion der semantischen Bedeutung des Wertbegriffs liefert Mario Bunge (1989). Der Wert einer Sache für ein Subjekt bemisst sich daran, wie gut sie sich unter gegebenen Randbedingungen zur Erreichung eines bestimmten Ziels eignet (Bunge & Mahner 2004, S. 173).
 
-In meinem Aufsatz *Die Lösung des Sein-Sollen-Problems* lege ich dar, dass die Linienfitness das tatsächliche objektive Oberziel eines jeden Lebewesens ist. Linienfitness ist der langfristige Fortbestand, die Reproduktion und die adaptive Bewährung der eigenen genealogischen Linie unter wechselnden Umweltbedingungen (Delor 2026a, Abschn. 5.9).
+In meinem Aufsatz [*Die Lösung des Sein-Sollen-Problems*](https://doi.org/10.5281/zenodo.18910002) lege ich dar, dass die Linienfitness das tatsächliche objektive Oberziel eines jeden Lebewesens ist. Linienfitness ist der langfristige Fortbestand, die Reproduktion und die adaptive Bewährung der eigenen genealogischen Linie unter wechselnden Umweltbedingungen (Delor 2026a, Abschn. 5.9).
 
 Damit ist auch Moores *Open-Question-Argument* beantwortet. Bei jedem instrumentellen Ziel lässt sich sinnvoll fragen, ob dessen Verfolgung selbst gut ist. Die Bewertung erfolgt anhand eines übergeordneten Ziels. Die Frage hingegen, ob die Linienfitness als oberstes Ziel selbst gut sei, ist sinnlos. Sie setzt einen weiteren übergeordneten Maßstab voraus, anhand dessen die Linienfitness bewertet werden könnte. Dann wäre sie aber kein Oberziel mehr.
 
@@ -261,7 +262,7 @@ Eine ausführliche Kritik des Utilitarissmus findet sich in meinem Artikel [Der 
 Veit selbst äußert sein Unverständnis darüber, wie Utilitaristen von den subjektiven Werten einzelner Lebewesen zu dem gelangen, was vom Standpunkt des Universums aus objektiv wertvoll sein soll (Veit 2026b, Abs. 6–7). Dabei übersieht er, dass bereits das utilitaristische Maximierungsprinzip eben diesen Standpunkt voraussetzt. Die Forderung, die Summe der subjektiven Werte aller Lebewesen zu maximieren, ergibt sich aus keiner dieser individuellen Wertungen. Sie wird von außen an die einzelnen Lebewesen gestellt.
 
 
-## Der Irrtum des Utilitarismus und die Lösung des Sein-Sollen-Problems {#sein-sollen}
+## Der Irrtum des Utilitarismus und [die Lösung des Sein-Sollen-Problems](https://doi.org/10.5281/zenodo.18910002) {#sein-sollen}
 
 Warum empfinden wir überhaupt Freude und Leid? Warum riskieren Menschen ihr eigenes Leben für ihre Kinder? Warum können uns Verhaltensweisen belohnen, mit denen wir unsere Lebensgrundlagen zerstören?
 
@@ -269,7 +270,7 @@ Die Entstehung unserer Präferenzen ist selbst erklärungsbedürftig (vgl. [Absc
 
 Dass weder Humes Begründungsforderung noch der naturalistische Fehlschluss eine prinzipielle Sperre gegen eine naturalistische Ethik darstellen, bedeutet keineswegs, dass jeder beliebige Schluss vom Sein auf ein Sollen gültig wäre. Die definitorische Gleichsetzung des Guten mit Wohlbefinden oder Präferenzbefriedigung bleibt ein definitorischer Fehlschluss.
 
-In meinem Aufsatz *Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie* rekonstruiere ich ausgehend vom relationalen Wertbegriff das Sollen als zielrelativen ophelischen Operator. Eine Handlung soll unter gegebenen Randbedingungen genau dann ausgeführt werden, wenn sie das betreffende Ziel fördert.
+In meinem Aufsatz [*Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie*](https://doi.org/10.5281/zenodo.18910002) rekonstruiere ich ausgehend vom relationalen Wertbegriff das Sollen als zielrelativen ophelischen Operator. Eine Handlung soll unter gegebenen Randbedingungen genau dann ausgeführt werden, wenn sie das betreffende Ziel fördert.
 
 Da instrumentelle Ziele ihrerseits übergeordneten Zielen dienen, stellt sich die Frage nach dem obersten Ziel. Aristoteles kam mit seiner Eudaimonia der Lösung bereits erstaunlich nahe. Allerdings ist auch das gelingende Leben nur ein proximaler Indikator für die Erreichung eines übergeordneten Ziels.
 
@@ -418,6 +419,8 @@ Das ist Sophisterei.
 
 Veit fordert die Abschaffung der Moral. Nach seiner eigenen sollen wir die Gesellschaft organisieren.
 
+Was Veit hier als Lösung sämtlicher Probleme der Ethik und Metaethik präsentiert, könnte in einem philosophischen Einführungsseminar als Übung zur Identifikation von Fehlschlüssen und eristischen Kunstgriffen dienen. Persönliche Anekdoten, Geschmacksurteile und Metaphern ersetzen Argumente. Hinzu kommen falsche Dichotomien, Kategorienfehler, Zirkelschlüsse und Strohmannargumente. Historischen Philosophen werden Positionen unterstellt, um sie anschließend als Autoritäten für die eigene Auffassung ins Feld zu führen. Veit vertritt gleichzeitig miteinander unvereinbare Positionen und verwickelt sich mehrfach in logische Widersprüche. Er moralisiert gegen das Moralisieren und praktiziert dabei eine geradezu mustergültige Doppelmoral. Wie jemand, der derart argumentiert, auch nur einen Bachelorabschluss in Philosophie erwerben konnte, ist mir schleierhaft. Dass er darüber hinaus einen Masterabschluss erworben, promoviert und es schließlich zum Assistant Professor gebracht hat, wirft kein gutes Licht auf den Zustand der philosophischen Fakultäten. Aber dazu mehr in einem anderen Beitrag.
+
 ## Quellen und Literatur {#quellen}
 
 ### Walter Veit
@@ -438,7 +441,7 @@ https://walterveit.substack.com/p/the-end-of-moral-philosophy-a-video
 
 ### Eigene Arbeiten
 
-Delor, Frieder Sebastian (2026a). *Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie*.  
+Delor, Frieder Sebastian (2026a). [*Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie*](https://doi.org/10.5281/zenodo.18910002).  
 Deutsche Fassung: https://philpapers.org/archive/DELDLD-13.pdf  
 Englische Fassung: https://zenodo.org/records/22304356
 

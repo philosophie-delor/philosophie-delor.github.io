@@ -19,6 +19,7 @@ categories:
   - Moral Error Theory
   - Utilitarianism
   - Pragmatism
+  - Sophistry
 description: "Walter Veit wants to abolish all moralism except his own. He denies the existence of objective moral values yet presumes to tell us to organise society according to his utilitarian principles. He conceals this contradiction with sophistry and calls it pragmatism."
 params:
   bookToC: true
@@ -417,6 +418,8 @@ Yet he presents his own answer as the only option, dismisses objections to it as
 This is sophistry.
 
 Veit calls for the abolition of morality. His own morality is to govern how we organise society.
+
+What Veit presents here as the solution to all the problems of ethics and metaethics could serve as an exercise in identifying fallacies and eristic stratagems in an introductory philosophy seminar. Personal anecdotes, judgements of taste and metaphors take the place of arguments. Added to these are false dichotomies, category errors, circular reasoning and straw man arguments. Philosophers of the past are falsely attributed positions so that they can subsequently be invoked as authorities in support of his own views. Veit simultaneously holds mutually incompatible positions and repeatedly entangles himself in logical contradictions. He moralises against moralising while displaying a textbook example of double standards. How anyone who argues in this manner could have obtained even a bachelor’s degree in philosophy is beyond me. That he went on to obtain a master’s degree, earn a doctorate and ultimately become an Assistant Professor reflects poorly on the state of philosophy departments in general. But more on that in another article.
 
 ## Sources and References {#quellen}
 
