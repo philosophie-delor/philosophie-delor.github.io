@@ -1,8 +1,29 @@
 ---
 date: '2026-12-30T09:54:44+01:00'
-draft: true
-title: 'Walter Viet'
+draft: false
+title: "Die Abschaffung der Moral unter Beibehaltung der eigenen"
+weight: 10
+tags:
+  - Walter Veit
+  - The End of Moral Philosophy
+  - John Leslie Mackie
+  - Moral Error Theory
+  - Utilitarismus
+  - Effektiver Altruismus
+  - Objektive moralische Werte
+  - Sein-Sollen-Problem
+  - Linienfitness
+categories:
+  - Moralischer Nihilismus
+  - Moralischer Abolitionismus
+  - Moralische Irrtumstheorie
+  - Utilitarismus
+  - Pragmatismus
+description: "Walter Veit will jeden Moralismus abschaffen außer seinem eigenen. Er bestreitet die Existenz objektiver moralischer Werte, schreibt uns aber vor, die Gesellschaft nach seinen utilitaristischen Prinzipien zu organisieren. Diesen Widerspruch kaschiert er mit Sophisterei und nennt das Pragmatismus."
+params:
+  bookToC: true
 ---
+
 # Die Abschaffung der Moral unter Beibehaltung der eigenen {#einleitung}
 
 *Eine Kritik an Walter Veits „The End of Moral Philosophy“*
@@ -53,7 +74,7 @@ Dem letzten Satz ist zuzustimmen. Selbst Menschen mit denselben Wünschen könne
 
 Auch Joyce ist insofern zuzustimmen, als das, was ein Mensch tun soll, seinen bewussten Wünschen durchaus widersprechen kann. Daraus folgt jedoch keineswegs, dass es keine objektiven Werte geben könne. Denn ob eine Handlung für ein Lebewesen von Wert ist, hängt davon ab, inwieweit sie dessen tatsächliche Ziele fördert, letztlich sein evolutionär bestimmtes Oberziel (vgl. *Die Lösung des Sein-Sollen-Problems*, Abschnitt 5.9).
 
-Weshalb ein zielrelatives Werturteil objektiv gültig sein kann, behandle ich in [Abschnitt 2](#wertbegriff), weshalb die tatsächlichen Ziele eines Lebewesens keineswegs mit seinen bewussten Wünschen übereinstimmen müssen, in [Abschnitt 8](#sein-sollen).
+Weshalb ein zielrelatives Werturteil objektiv gültig sein kann, behandle ich in [Abschnitt 2](#wertbegriff), weshalb die tatsächlichen Ziele eines Lebewesens keineswegs mit seinen bewussten Wünschen übereinstimmen müssen, in [Abschnitt 4](#sein-sollen).
 
 Zunächst sind vier verbreitete Einwände gegen eine objektive naturalistische Ethik zu prüfen. Veit selbst führt sie in seinem Substack-Aufsatz nicht aus.
 
@@ -113,7 +134,7 @@ Eine explizite Definition findet sich in seinem Aufsatz nicht. Seiner Gegenüber
 
 Veit erkennt durchaus, dass Werte immer an ein Subjekt gebunden sind (Veit 2026b, Abs. 34). Diese Erkenntnis ist keineswegs neu. Bereits Aristoteles erkannte die Zielabhängigkeit von Werten und unterschied zwischen instrumentellen Zielen und einem obersten Ziel (NE 1.1–2, 1.7).
 
-Veit begeht dabei allerdings einen Kategorienfehler, der in der Metaethik sehr häufig anzutreffen ist. Er schließt von der ontologischen Subjektivität der Werte auf die epistemische Subjektivität der Werturteile. 
+Veit begeht dabei einen Kategorienfehler, der in der Metaethik sehr häufig anzutreffen ist. Er schließt von der ontologischen Subjektivität der Werte auf die epistemische Subjektivität der Werturteile.
 
 Etwas kann immer nur für ein Subjekt im Hinblick auf das Erreichen eines Ziels wertvoll sein (ontologisch subjektiv). Ob es unter gegebenen Randbedingungen tatsächlich das Erreichen dieses Ziels fördert, lässt sich unabhängig von persönlichen Meinungen überprüfen (epistemisch objektiv). Man kann sich darüber irren, was für einen selbst von Wert ist (Delor 2026a, Abschn. 2.2.5).
 
@@ -148,11 +169,11 @@ Der Präferenzutilitarismus erhebt die Befriedigung der individuellen Präferenz
 
 Allerdings können wir uns sowohl hinsichtlich unserer Ziele als auch hinsichtlich der zu ihrer Verwirklichung geeigneten Mittel irren. Die Befriedigung einer Präferenz kann daher den tatsächlichen Interessen des Betroffenen unmittelbar zuwiderlaufen (vgl. [Abschnitt 2](#wertbegriff)).
 
-#### Der Handlungsutilitarismus org {#handlungsutilitarismus}
+#### Der Handlungsutilitarismus {#handlungsutilitarismus}
 
 Der Handlungsutilitarismus beurteilt jede einzelne Handlung anhand ihrer Konsequenzen. Moralisch richtig ist danach diejenige Handlung, die unter den verfügbaren Alternativen den größten Gesamtnutzen hervorbringt.
 
-Insofern ist der Handlungsutilitarismus eine Form des Pragmatismus. Der Handlungsutilitarismus allein legt   nicht fest, welcher Wert maximiert werden soll. Ohne einen solchen Wertmaßstab lässt sich weder der Gesamtnutzen einer Handlung bestimmen noch entscheiden, welche Handlung vorzuziehen ist. Die Forderung nach Maximierung des Gesamtnutzens bleibt somit eine Leerformel. (vgl. [Abschnitt 4](#pragmatismus)).
+Insofern ist der Handlungsutilitarismus eine Form des Pragmatismus. Der Handlungsutilitarismus allein legt nicht fest, welcher Wert maximiert werden soll. Ohne einen solchen Wertmaßstab lässt sich weder der Gesamtnutzen einer Handlung bestimmen noch entscheiden, welche Handlung vorzuziehen ist. Die Forderung nach Maximierung des Gesamtnutzens bleibt somit eine Leerformel (vgl. [Abschnitt 5](#pragmatismus)).
 
 #### Der Regelutilitarismus {#regelutilitarismus}
 
@@ -250,7 +271,7 @@ Dass weder Humes Begründungsforderung noch der naturalistische Fehlschluss eine
 
 In meinem Aufsatz *Die Lösung des Sein-Sollen-Problems auf Basis des kritischen Rationalismus und der Evolutionstheorie* rekonstruiere ich ausgehend vom relationalen Wertbegriff das Sollen als zielrelativen ophelischen Operator. Eine Handlung soll unter gegebenen Randbedingungen genau dann ausgeführt werden, wenn sie das betreffende Ziel fördert.
 
-Da instrumentelle Ziele ihrerseits übergeordneten Zielen dienen, stellt sich die Frage nach dem obersten Ziel. Aristoteles kam mit seiner Eudaimonia der Lösung bereits erstaunlich nahe. Allerdings ist auch das gelingende Lebenauch nur ein proximaler Indikator für die Erreichung eines übergeordneten Ziels.
+Da instrumentelle Ziele ihrerseits übergeordneten Zielen dienen, stellt sich die Frage nach dem obersten Ziel. Aristoteles kam mit seiner Eudaimonia der Lösung bereits erstaunlich nahe. Allerdings ist auch das gelingende Leben nur ein proximaler Indikator für die Erreichung eines übergeordneten Ziels.
 
 Dieses Oberziel muss anhand der tatsächlichen Zielstruktur lebender Systeme empirisch rekonstruiert werden. Da sämtliche Lebewesen einschließlich ihrer Bedürfnisse und Dispositionen durch Evolution entstanden sind, muss sich auch ihre Zielstruktur evolutionstheoretisch erklären lassen.
 
@@ -344,7 +365,7 @@ Selbst wenn das eigene Wohlbefinden der oberste Maßstab menschlichen Handelns w
 
 ## Die objektive Theorie des richtigen Urlaubs {#urlaub}
 
-Veit veranschaulicht seine Kritik an objektiven Moralvorstellungen anhand einer Gruppe von Freunden, die gemeinsam Urlaub machen möchte. Der eine möchte Ski fahren, der andere ans Meer, ein weiterer sich ausruhen und der vierte feiern. Nun entwickle einer von ihnen eine objektive Theorie des richtigen Urlaubs, die zufällig seinem persönlichen Wunsch entspreche. (Veit 2026b, Abs. 25–26).
+Veit veranschaulicht seine Kritik an objektiven Moralvorstellungen anhand einer Gruppe von Freunden, die gemeinsam Urlaub machen möchte. Der eine möchte Ski fahren, der andere ans Meer, ein weiterer sich ausruhen und der vierte feiern. Nun entwickle einer von ihnen eine objektive Theorie des richtigen Urlaubs, die zufällig seinem persönlichen Wunsch entspreche (Veit 2026b, Abs. 25–26).
 
 Die Freunde könnten sich durchaus darüber einig sein, dass der Urlaub ihrer Erholung dienen soll. Welche Form des Urlaubs diesem Ziel am besten dient, hängt von den jeweiligen Lebensumständen und Bedürfnissen ab. Darüber können sich die Beteiligten sogar hinsichtlich ihrer eigenen Person irren.
 
@@ -364,7 +385,7 @@ Mackie fährt fort, es handle sich um einen Utilitarismus ohne dessen charakteri
 
 Auf den Seiten 145 und 146 bestreitet Mackie ausdrücklich, dass es einen guten Grund gebe, der allgemeinen Befriedigung von Wünschen eine besondere normative Vorrangstellung einzuräumen. Er kritisiert insbesondere die Austauschbarkeit der Befriedigung der Wünsche eines Menschen gegen die Befriedigung der Wünsche eines anderen.
 
-Mackie formuliert hier selbst den zuvor vorgebrachten Einwand gegen Veits Utilitarismus (vgl. [Abschnitt 5](#opferung)).
+Mackie formuliert hier selbst den zuvor vorgebrachten Einwand gegen Veits Utilitarismus (vgl. [Abschnitt 6](#opferung)).
 
 Veit versucht außerdem, bereits Bentham und Mill als Anhänger des moralischen Nihilismus darzustellen. Als Beleg führt er Benthams Aussage an, normative Begriffe wie *ought*, *right* und *wrong* erhielten erst im Lichte des Nützlichkeitsprinzips eine Bedeutung (Veit 2026b, Abs. 30–33, Bentham 1789, Kap. 1, § 10).
 
@@ -483,20 +504,17 @@ Singer, Peter (2015). *The Most Good You Can Do*. Yale University Press.
 Street, Sharon (2006). A Darwinian Dilemma for Realist Theories of Value. *Philosophical Studies*, 127 (1), S. 109–166.  
 https://doi.org/10.1007/s11098-005-1726-6
 
-Veit, Walter (2026d). *New Objection to Utilitarianism: Jeremy Bentham Was Autistic. Effective Altruism, Neurodiversity, and Epistemic Injustice*. Substack, 10. Oktober 2026.
+Veit, Walter (2026d). *New Objection to Utilitarianism: Jeremy Bentham Was Autistic. Effective Altruism, Neurodiversity, and Epistemic Injustice*. Substack, 10. Oktober 2026.  
 https://walterveit.substack.com/p/new-objection-to-utilitarianism-jeremy
 
-Browning, Heather & Veit, Walter (2021). Does utilitarianism need a rethink? Review of Louis Narens and Brian Skyrms’ *The Pursuit of Happiness*. Journal of Economic Methodology.
+Browning, Heather & Veit, Walter (2021). Does utilitarianism need a rethink? Review of Louis Narens and Brian Skyrms’ *The Pursuit of Happiness*. Journal of Economic Methodology.  
 https://doi.org/10.1080/1350178X.2021.1985755
 
-Greaves, Hilary & MacAskill, William (2025). The Case for Strong Longtermism. In: *Essays on Longtermism: Present Action for the Distant Future*. Oxford University Press, S. 17–49.
+Greaves, Hilary & MacAskill, William (2025). The Case for Strong Longtermism. In: *Essays on Longtermism: Present Action for the Distant Future*. Oxford University Press, S. 17–49.  
 https://doi.org/10.1093/9780191979972.003.0003
 
-Singer, Peter (1972). Famine, Affluence, and Morality. *Philosophy & Public Affairs*, 1 (3), S. 229–243.
+Singer, Peter (1972). Famine, Affluence, and Morality. *Philosophy & Public Affairs*, 1 (3), S. 229–243.  
 https://www.jstor.org/stable/2265052
-
-Veit, Walter (2026d). *New Objection to Utilitarianism: Jeremy Bentham Was Autistic. Effective Altruism, Neurodiversity, and Epistemic Injustice*. Substack, 10. Oktober 2026.
-https://walterveit.substack.com/p/new-objection-to-utilitarianism-jeremy
 
 Veit, Walter (2026e). *My Job Is At Risk*. Substack, 21. Dezember 2026.  
 https://walterveit.substack.com/p/my-job-is-at-risk
