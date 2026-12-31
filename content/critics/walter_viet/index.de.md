@@ -2,7 +2,7 @@
 date: '2026-12-30T09:54:44+01:00'
 draft: false
 title: "Die Abschaffung der Moral unter Beibehaltung der eigenen"
-weight: 10
+weight: 20
 tags:
   - Walter Veit
   - The End of Moral Philosophy
