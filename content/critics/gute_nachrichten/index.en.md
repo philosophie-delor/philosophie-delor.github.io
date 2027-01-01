@@ -53,7 +53,7 @@ How do I, someone who devotes a considerable part of his own spare time to philo
 
 I first came across Walter Veit through the Facebook group *Academic Philosophy*, where he regularly promotes his publications and YouTube videos. One of these videos bears the promising title *The End of Moral Philosophy*.
 
-In it, Veit takes the view that by combining moral nihilism with utilitarianism he can solve all the problems of ethics and metaethics once and for all. I have already explained at length in my essay *Abolishing Morality While Keeping One’s Own* why this view rests on a whole series of philosophical errors and contradictions.
+In it, Veit takes the view that by combining moral nihilism with utilitarianism he can solve all the problems of ethics and metaethics once and for all. I have already explained at length in my essay [Abolishing Morality While Keeping One’s Own](https://philosophie-delor.github.io/de/critics/walter_viet/) why this view rests on a whole series of philosophical errors and contradictions.
 
 Towards the end of his video, Veit also explains to us why so many of his colleagues reject moral nihilism and utilitarianism.
 
@@ -79,7 +79,7 @@ See [Abolishing Morality While Keeping One’s Own](https://philosophie-delor.gi
 
 What Veit presents as the solution to all the problems of ethics and metaethics could serve as an exercise in identifying fallacies and eristic tricks in an introductory philosophy seminar. Personal anecdotes, judgements of taste and metaphors take the place of arguments. Add to these false dichotomies, category errors, circular reasoning and straw man arguments. He attributes positions to philosophers of the past so that he can then cite them as authorities in support of his own view. Veit simultaneously espouses mutually incompatible positions and repeatedly contradicts himself. He moralises against moralising and in doing so gives us a textbook example of double standards. How anyone who argues like this could have earned so much as a bachelor’s degree in philosophy is beyond me. That he went on to earn a master’s degree, obtain a doctorate and finally make it to assistant professor reflects poorly on the state of university philosophy departments.
 
-## How to Become the Most Prolific Philosopher of Your Generation
+## How to Become the Most Prolific Sophist of Your Generation
 
 Walter Veit is merely one example. The way he goes about his work has long been the norm in modern academic philosophy. For further examples, see my other critiques on this website.
 
@@ -180,13 +180,13 @@ I doubt that very many of the philosophers and social scientists who find themse
 
 With the help of artificial intelligence, one can now amass an extraordinary publication record even without knowing Walter Veit’s ten best-kept secrets. The servers of Zenodo, PhilPapers and other platforms are already being flooded with papers riddled with fallacies, contradictions and claims refuted long ago. Then there are the countless videos, blog posts and books in which wishful thinking, know-it-all arrogance, manipulative propaganda and shrill moralising are passed off as philosophy.
 
-Giving up, however, is out of the question for me. So I shall continue to expose bullshit from time to time. I regard that as a necessary evil. I would much rather spend my time solving genuine philosophical problems using the best means at my disposal. At present, I am chiefly concerned with the implications of my solution to the is–ought problem and with the question of how we ought to deal with artificial intelligence.
+Giving up, however, is out of the question for me. So I shall continue to expose bullshit from time to time. I regard that as a necessary evil. I would much rather spend my time solving genuine philosophical problems using the best means at my disposal. At present, I am chiefly concerned with the implications of my [solution to the is–ought problem](https://doi.org/10.5281/zenodo.18915485) and with the question of how we ought to deal with artificial intelligence.
 
 I do, however, have a second piece of good news. We have long known how to expose sophistry for what it is. Arthur Schopenhauer, in his *Eristic Dialectic*, described 38 tricks for winning an argument even when you are wrong.
 
 Those who would also like to find out whether they are right have some excellent tools at their disposal in Karl Popper’s critical rationalism, the Quine–Duhem thesis, Mario Bunge’s systemic materialism and Gerhard Vollmer’s evolutionary epistemology.
 
-I introduce some of these tools in the blog posts listed below and in the methodological section of my paper *The Solution to the Is–Ought Problem*. In doing so, I hope to help as many people as possible develop their critical thinking skills and learn to distinguish sophistry from genuine philosophy.
+I introduce some of these tools in the blog posts listed below and in the methodological section of my paper [The Solution to the Is–Ought Problem](https://doi.org/10.5281/zenodo.18915485). In doing so, I hope to help as many people as possible develop their critical thinking skills and learn to distinguish sophistry from genuine philosophy.
 
 So I shall savour the good news a little longer and then get back to work. Perhaps along the way I shall find a few more allies who, like me, want to know how the world really works and what follows from that for us and for the way we live.
 
@@ -197,7 +197,7 @@ So I shall savour the good news a little longer and then get back to work. Perha
 - [What Is Quality?](https://philosophie-delor.github.io/de/philosophy/what-is-qualety/)
 - [Minimum Standards for a Productive Philosophical Discussion](https://philosophie-delor.github.io/de/philosophy/mindeststandards/)
 - [A Reading List for Critical Thinking](https://philosophie-delor.github.io/de/philosophy/reading_list/)
-- [The Solution to the Is–Ought Problem](https://philpapers.org/rec/DELDLD-13), especially the section *Methodological and Epistemic Basis*.
+- [The Solution to the Is–Ought Problem](https://doi.org/10.5281/zenodo.18915485), especially the section *Methodological and Epistemic Basis*.
 
 ## References and Bibliography
 

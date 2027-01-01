@@ -53,7 +53,7 @@ Wie komme ich als jemand, der selbst einen erheblichen Teil seiner Freizeit der 
 
 Auf Walter Veit wurde ich durch die Facebook-Gruppe *Academic Philosophy* aufmerksam, in der er regelmäßig für seine Veröffentlichungen und YouTube-Videos wirbt. Eines dieser Videos trägt den vielversprechenden Titel *The End of Moral Philosophy*.
 
-Darin vertritt Veit die Auffassung, durch die Verbindung des moralischen Nihilismus mit dem Utilitarismus sämtliche Probleme der Ethik und Metaethik ein für alle Mal lösen zu können. Weshalb diese Auffassung auf einer ganzen Reihe philosophischer Irrtümer und Widersprüche beruht, habe ich bereits in meinem Aufsatz *Die Abschaffung der Moral unter Beibehaltung der eigenen* ausführlich dargelegt.
+Darin vertritt Veit die Auffassung, durch die Verbindung des moralischen Nihilismus mit dem Utilitarismus sämtliche Probleme der Ethik und Metaethik ein für alle Mal lösen zu können. Weshalb diese Auffassung auf einer ganzen Reihe philosophischer Irrtümer und Widersprüche beruht, habe ich bereits in meinem Aufsatz [Die Abschaffung der Moral unter Beibehaltung der eigenen](https://philosophie-delor.github.io/de/critics/walter_viet/) ausführlich dargelegt.
 
 Gegen Ende seines Videos erklärt uns Veit auch, weshalb so viele seiner Kollegen den moralischen Nihilismus und den Utilitarismus ablehnten.
 
@@ -79,7 +79,7 @@ Selbstverständlich sagt eine solche psychologische Erklärung nichts über die 
 
 Was Veit dort als Lösung sämtlicher Probleme der Ethik und Metaethik präsentiert, könnte in einem philosophischen Einführungsseminar als Übung zur Identifikation von Fehlschlüssen und eristischen Kunstgriffen dienen. Persönliche Anekdoten, Geschmacksurteile und Metaphern ersetzen Argumente. Hinzu kommen falsche Dichotomien, Kategorienfehler, Zirkelschlüsse und Strohmannargumente. Historischen Philosophen werden Positionen unterstellt, um sie anschließend als Autoritäten für die eigene Auffassung ins Feld zu führen. Veit vertritt gleichzeitig miteinander unvereinbare Positionen und verwickelt sich mehrfach in logische Widersprüche. Er moralisiert gegen das Moralisieren und praktiziert dabei eine geradezu mustergültige Doppelmoral. Wie jemand, der derart argumentiert, auch nur einen Bachelorabschluss in Philosophie erwerben konnte, ist mir schleierhaft. Dass er darüber hinaus einen Masterabschluss erworben, promoviert und es schließlich zum Assistant Professor gebracht hat, wirft kein gutes Licht auf den Zustand der philosophischen Fakultäten.
 
-## Wie man zum produktivsten Philosophen seiner Generation wird
+## Wie man zum produktivsten Sophist seiner Generation wird
 
 Walter Veit ist lediglich ein Beispiel. Die von ihm hier vorgeführte Arbeitsweise ist in der modernen akademischen Philosophie längst die Regel. Siehe dazu als Beispiele meine anderen Kritiken hier.
 
@@ -180,13 +180,13 @@ Ich bezweifle, dass sich sonderlich viele der arbeitslos gewordenen Philosophen 
 
 Mithilfe künstlicher Intelligenz lässt sich inzwischen auch ohne die zehn bestgehüteten Geheimnisse Walter Veits eine außerordentliche Publikationstätigkeit entfalten. Schon heute werden die Server von Zenodo, PhilPapers und anderen Plattformen mit Aufsätzen überschwemmt, die vor Fehlschlüssen, Widersprüchen und längst widerlegten Behauptungen strotzen. Hinzu kommen die unzähligen Videos, Blogbeiträge und Bücher, in denen uns Wunschdenken, Besserwisserei, manipulative Propaganda und moralisierendes Geplärr als Philosophie verkauft werden.
 
-Aufgeben kommt für mich allerdings nicht infrage. Ich werde also auch weiterhin gelegentlich Bullshit aufdecken. Das halte ich für ein notwendiges Übel. Meine Zeit verwende ich wesentlich lieber darauf, mit den besten mir zur Verfügung stehenden Mitteln echte philosophische Probleme zu lösen. Derzeit beschäftige ich mich vor allem mit den Konsequenzen meiner Lösung des Sein-Sollen-Problems und mit der Frage, wie wir mit künstlicher Intelligenz umgehen sollen.
+Aufgeben kommt für mich allerdings nicht infrage. Ich werde also auch weiterhin gelegentlich Bullshit aufdecken. Das halte ich für ein notwendiges Übel. Meine Zeit verwende ich wesentlich lieber darauf, mit den besten mir zur Verfügung stehenden Mitteln echte philosophische Probleme zu lösen. Derzeit beschäftige ich mich vor allem mit den Konsequenzen meiner [Lösung des Sein-Sollen-Problems](https://doi.org/10.5281/zenodo.18910002) und mit der Frage, wie wir mit künstlicher Intelligenz umgehen sollen.
 
 Eine zweite gute Nachricht habe ich allerdings noch. Die Mittel, mit denen sich Sophisterei als solche entlarven lässt, sind längst bekannt. Schon Arthur Schopenhauer hat in seiner *Eristischen Dialektik* 38 Kunstgriffe beschrieben, mit denen man auch dann recht behalten kann, wenn man unrecht hat.
 
 Wer darüber hinaus herausfinden möchte, ob er selbst recht hat, dem stehen mit Karl Poppers kritischem Rationalismus, der Quine-Duhem-These, Mario Bunges systemischem Materialismus und Gerhard Vollmers evolutionärer Erkenntnistheorie ausgezeichnete Werkzeuge zur Verfügung.
 
-Einige dieser Werkzeuge stelle ich in den unten aufgeführten Blogbeiträgen und im methodischen Teil meines Aufsatzes *Die Lösung des Sein-Sollen-Problems* vor. Damit möchte ich möglichst vielen Menschen helfen, sich im kritischen Denken zu üben und Sophisterei von echter Philosophie zu unterscheiden.
+Einige dieser Werkzeuge stelle ich in den unten aufgeführten Blogbeiträgen und im methodischen Teil meines Aufsatzes [Die Lösung des Sein-Sollen-Problems](https://doi.org/10.5281/zenodo.18910002) vor. Damit möchte ich möglichst vielen Menschen helfen, sich im kritischen Denken zu üben und Sophisterei von echter Philosophie zu unterscheiden.
 
 Ich werde mich also noch ein wenig über die gute Nachricht freuen und mich dann wieder an die Arbeit machen. Vielleicht gewinne ich auf diesem Wege ein paar Mitstreiter, die ebenso wie ich wissen wollen, wie die Welt wirklich funktioniert und was daraus für uns und unser Leben folgt.
 
@@ -197,7 +197,7 @@ Ich werde mich also noch ein wenig über die gute Nachricht freuen und mich dann
 - [Was ist Qualität?](https://philosophie-delor.github.io/de/philosophy/what-is-qualety/)
 - [Mindeststandards für eine gelingende philosophische Diskussion](https://philosophie-delor.github.io/de/philosophy/mindeststandards/)
 - [Eine Leseliste für kritisches Denken](https://philosophie-delor.github.io/de/philosophy/reading_list/)
-- [Die Lösung des Sein-Sollen-Problems](https://philpapers.org/rec/DELDLD-13), insbesondere der Abschnitt *Methodologische und epistemische Basis*.
+- [Die Lösung des Sein-Sollen-Problems](https://doi.org/10.5281/zenodo.18910002), insbesondere der Abschnitt *Methodologische und epistemische Basis*.
 
 ## Quellen und Literatur
 
