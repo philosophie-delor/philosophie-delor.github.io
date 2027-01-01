@@ -31,7 +31,7 @@ params:
 
 Es kommt ausgesprochen selten vor, dass man aus der akademischen Philosophie etwas Gutes zu berichten hat.
 
-Wie schlecht es um weite Teile der Geistes-, Sozial- und Kulturwissenschaften bestellt ist, zu denen auch die akademische Philosophie gehört, zeigen die Sokal-Affäre, die Sokal-Affäre 2.0, der Boghossian-Report und zahlreiche weitere Untersuchungen und Berichte (Sokal 1996, Lindsay, Boghossian und Pluckrose 2018, Boghossian et al. 2026). Eine kleine Kostprobe davon findet der Leser auch in den Kritiken, die ich auf dieser Webseite veröffentlicht habe.
+Wie schlecht es um weite Teile der Geistes-, Sozial- und Kulturwissenschaften bestellt ist, zu denen auch die akademische Philosophie gehört, zeigen die Sokal-Affäre, die Sokal-Affäre 2.0, der Boghossian-Report, die von Helen Pluckrose und James Lindsay in ihrem Buch *Zynische Theorien* vorgebrachten Kritiken, Stephen Hicks’ Kritik am Postmodernismus, zahlreiche weitere Untersuchungen und Berichte sowie als Beispiele auch meine hier auf dieser Webseite veröffentlichten Kritiken an zeitgenössischen Philosophen (Sokal 1996, Lindsay, Boghossian und Pluckrose 2018, Boghossian et al. 2026, Pluckrose und Lindsay 2022, Hicks 2004).
 
 Eine weitere katastrophal schlechte philosophische Arbeit voller Widersprüche, Scheinargumente, Fehlschlüsse und eristischer Kunstgriffe wäre daher wohl kaum eine Neuigkeit, die noch irgendjemanden aufhorchen ließe. Tatsächlich wird an den philosophischen Fakultäten dieser Welt derart viel Unsinn produziert, dass selbst ganze Generationen ordentlich ausgebildeter Philosophen mit dessen gründlicher Widerlegung nicht nachkämen.
 
@@ -45,7 +45,7 @@ Er beklagt darin die finanziellen Schwierigkeiten der britischen Hochschulen und
 
 Was für Walter Veit eine schlechte Nachricht ist, halte ich für eine ausgesprochen gute. Und zwar für mich und für all jene, die mit ihren Steuergeldern auch noch jene Schmarotzer finanzieren müssen, die ihnen mit sophistischen Scheinargumenten ihre Weltsicht aufzudrängen versuchen.
 
-Selbst wenn sämtliche philosophischen Fakultäten sämtlicher Hochschulen geschlossen werden sollten, würde ich ihnen keine einzige Träne nachweinen.
+Selbst wenn sämtliche philosophischen Fakultäten der Hochschulen geschlossen werden sollten, täte es mir nur für die verschwindend kleine Minderheit der dort noch tätigen echten Philosophen leid. Dennoch würde ich die Schließungen begrüßen, da ich überzeugt bin, dass ihr gesellschaftlicher Nutzen den Schaden für die wenigen, die es möglicherweise zu Unrecht träfe, bei Weitem überwiegen würde.
 
 Wie komme ich als jemand, der selbst einen erheblichen Teil seiner Freizeit der Philosophie widmet, zu einer solchen Einschätzung?
 
@@ -215,9 +215,13 @@ Delor, Frieder Sebastian (2026). [*Die Abschaffung der Moral unter Beibehaltung 
 
 Duhem, Pierre (1906). [*La théorie physique. Son objet et sa structure*](https://fr.wikisource.org/wiki/La_Th%C3%A9orie_physique/SECONDE_PARTIE/Chapitre_VI/II). Chevalier & Rivière. Insbesondere Teil 2, Kapitel 6, § 2, S. 301–308.
 
+Hicks, Stephen R. C. (2004). *Explaining Postmodernism: Skepticism and Socialism from Rousseau to Foucault.* Scholargy Publishing. [Webseite des Autors](https://www.stephenhicks.org/explaining-postmodernism/)
+
 Lindsay, James A., Peter Boghossian und Helen Pluckrose (2018). [*Academic Grievance Studies and the Corruption of Scholarship*](https://areomagazine.com/2018/10/03/academic-grievance-studies-and-the-corruption-of-scholarship/). *Areo*, 3. Oktober 2018.
 
 Mackie, John Leslie (1977). *Ethics: Inventing Right and Wrong*. Penguin Books. Insbesondere S. 145–146 und 199–200.
+
+Pluckrose, Helen und James Lindsay (2022). *Zynische Theorien. Wie aktivistische Wissenschaft Race, Gender und Identität über alles stellt – und warum das niemandem nützt.* München, C.H.Beck. [Verlag](https://www.chbeck.de/zynische-theorien/product/33184963)
 
 Popper, Karl R. (1963). [*Conjectures and Refutations: The Growth of Scientific Knowledge*](https://www.routledge.com/Conjectures-and-Refutations/Popper/p/book/9780415285933). Routledge & Kegan Paul. Insbesondere Kapitel 1.
 

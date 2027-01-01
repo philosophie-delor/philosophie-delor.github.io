@@ -33,6 +33,8 @@ It is exceedingly rare to have anything good to report from the world of academi
 
 The Sokal affair, Sokal 2.0, the Boghossian Report and numerous other investigations and reports show just how bad things are in large parts of the humanities, the social sciences and cultural studies, academic philosophy included (Sokal 1996, Lindsay, Boghossian and Pluckrose 2018, Boghossian et al. 2026). Readers can also get a small taste of this in the critiques I have published on this website.
 
+The dismal state of large parts of the humanities, social sciences and cultural studies, including academic philosophy, is evident from the Sokal Affair, the Sokal Affair 2.0, the Boghossian Report, the criticisms put forward by Helen Pluckrose and James Lindsay in their book *Cynical Theories*, Stephen Hicks’s critique of postmodernism, and numerous other studies and reports, as well as, by way of example, my own critiques of contemporary philosophers published on this website (Sokal 1996, Lindsay, Boghossian and Pluckrose 2018, Boghossian et al. 2026, Pluckrose and Lindsay 2020, Hicks 2004).
+
 Yet another abysmal philosophy paper riddled with contradictions, specious arguments, fallacies and eristic tricks would therefore scarcely qualify as news to make anyone sit up and take notice. In fact, philosophy departments the world over churn out so much nonsense that even whole generations of properly trained philosophers could never keep up with the task of thoroughly refuting it all.
 
 All the more gratifying, then, to have some good news to report from this quarter for once. Even if the bearer of the good news himself considers it very bad news indeed.
@@ -43,9 +45,9 @@ With these words Walter Veit, a philosopher who teaches at the University of Rea
 
 In it, he laments the financial difficulties facing British universities and the growing number of philosophy departments being shut down. His own department, he tells us, is now at risk too. His university has already offered staff financial incentives to take voluntary redundancy. He fears that compulsory redundancies or even the closure of the entire department may soon follow (Veit 2026d).
 
-What Walter Veit considers bad news strikes me as very good news indeed. Good news for me and for all those whose taxes go towards supporting the very parasites who try to foist their view of the world on them by means of sophistical arguments.
+What Walter Veit considers bad news strikes me as very good news indeed. Good news for me and for all those whose taxes go towards financing the parasitic behaviour of academics who try to foist their view of the world on the very people who support them by means of sophistical arguments.
 
-Even if every philosophy department at every university were to close down, I would not shed a single tear for them.
+Even if every philosophy department at every university were to close down, I would feel sorry only for the exceedingly small minority of genuine philosophers still working there. I would nevertheless welcome the closures, as I am convinced that the benefits to society would far outweigh the harm done to the few who might suffer unjustly as a result.
 
 How do I, someone who devotes a considerable part of his own spare time to philosophy, come to such a conclusion?
 
@@ -215,9 +217,13 @@ Delor, Frieder Sebastian (2026). [*Abolishing Morality While Keeping One’s Own
 
 Duhem, Pierre (1906). [*La théorie physique. Son objet et sa structure*](https://fr.wikisource.org/wiki/La_Th%C3%A9orie_physique/SECONDE_PARTIE/Chapitre_VI/II). Chevalier & Rivière. Especially Part 2, Chapter 6, § 2, pp. 301–308.
 
+Hicks, Stephen R. C. (2004). *Explaining Postmodernism: Skepticism and Socialism from Rousseau to Foucault.* Scholargy Publishing. [Author’s website](https://www.stephenhicks.org/explaining-postmodernism/)
+
 Lindsay, James A., Peter Boghossian and Helen Pluckrose (2018). [*Academic Grievance Studies and the Corruption of Scholarship*](https://areomagazine.com/2018/10/03/academic-grievance-studies-and-the-corruption-of-scholarship/). *Areo*, 3 October 2018.
 
 Mackie, John Leslie (1977). *Ethics: Inventing Right and Wrong*. Penguin Books. Especially pp. 145–146 and 199–200.
+
+Pluckrose, Helen and James Lindsay (2020). *Cynical Theories: How Activist Scholarship Made Everything about Race, Gender, and Identity—and Why This Harms Everybody.* Pitchstone Publishing. [Publisher](https://www.pitchstonebooks.com/catalog/cynical-theories)
 
 Popper, Karl R. (1963). [*Conjectures and Refutations: The Growth of Scientific Knowledge*](https://www.routledge.com/Conjectures-and-Refutations/Popper/p/book/9780415285933). Routledge & Kegan Paul. Especially Chapter 1.
 
