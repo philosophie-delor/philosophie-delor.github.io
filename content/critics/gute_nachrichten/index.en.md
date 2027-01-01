@@ -45,9 +45,9 @@ With these words Walter Veit, a philosopher who teaches at the University of Rea
 
 In it, he laments the financial difficulties facing British universities and the growing number of philosophy departments being shut down. His own department, he tells us, is now at risk too. His university has already offered staff financial incentives to take voluntary redundancy. He fears that compulsory redundancies or even the closure of the entire department may soon follow (Veit 2026d).
 
-What Walter Veit considers bad news strikes me as very good news indeed. Good news for me and for all those whose taxes go towards supporting the very parasites who try to foist their view of the world on them by means of sophistical arguments.
+What Walter Veit considers bad news strikes me as very good news indeed. Good news for me and for all those whose taxes go towards financing the parasitic behaviour of academics who try to foist their view of the world on the very people who support them by means of sophistical arguments.
 
-Even if every philosophy department at every university were to close down, I would not shed a single tear for them.
+Even if every philosophy department at every university were to close down, I would feel sorry only for the exceedingly small minority of genuine philosophers still working there. I would nevertheless welcome the closures, as I am convinced that the benefits to society would far outweigh the harm done to the few who might suffer unjustly as a result.
 
 How do I, someone who devotes a considerable part of his own spare time to philosophy, come to such a conclusion?
 

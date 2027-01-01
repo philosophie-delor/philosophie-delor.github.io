@@ -45,7 +45,7 @@ Er beklagt darin die finanziellen Schwierigkeiten der britischen Hochschulen und
 
 Was für Walter Veit eine schlechte Nachricht ist, halte ich für eine ausgesprochen gute. Und zwar für mich und für all jene, die mit ihren Steuergeldern auch noch jene Schmarotzer finanzieren müssen, die ihnen mit sophistischen Scheinargumenten ihre Weltsicht aufzudrängen versuchen.
 
-Selbst wenn sämtliche philosophischen Fakultäten sämtlicher Hochschulen geschlossen werden sollten, würde ich ihnen keine einzige Träne nachweinen.
+Selbst wenn sämtliche philosophischen Fakultäten der Hochschulen geschlossen werden sollten, täte es mir nur für die verschwindend kleine Minderheit der dort noch tätigen echten Philosophen leid. Dennoch würde ich die Schließungen begrüßen, da ich überzeugt bin, dass ihr gesellschaftlicher Nutzen den Schaden für die wenigen, die es möglicherweise zu Unrecht träfe, bei Weitem überwiegen würde.
 
 Wie komme ich als jemand, der selbst einen erheblichen Teil seiner Freizeit der Philosophie widmet, zu einer solchen Einschätzung?
 
